@@ -226,6 +226,21 @@ Labels each token in each 13- and 26-week window as beat / lost vs BTC, tests
 model, and checks every result against dropping any one token and shifting
 the window dates. Findings: [results/winners.md](results/winners.md).
 
+**When alts as a group beat BTC** (timing, not picking):
+
+```bash
+python -m crypto_value_research.regimes --history data/history_all/full_history.csv \
+    --save-majors data/majors_daily.csv --out results/regimes.json
+```
+
+Builds four alt baskets (the revenue tokens; ETH alone since 2016; the 20
+biggest alts of Jan 2018 and of Jan 2020, held with dead ones included) and
+checks six yes/no signals known in advance (BTC trend, BTC drawdown, recent
+alt momentum vs BTC, alt crash, rising protocol revenue) against the next 13
+and 26 weeks vs BTC. Uses a block bootstrap for overlapping weeks, first-half
+vs second-half and drop-one-year checks, and a learn-as-you-go switching
+strategy that only sees the past. Findings: [results/regimes.md](results/regimes.md).
+
 The full value score can't be rebuilt for past dates (holder payouts, supply
 growth and circulating supply have no free history), so this tests P/S alone
 on the tokens `history` covers: did the cheapest third beat the most expensive
