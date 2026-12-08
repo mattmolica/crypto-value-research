@@ -1,93 +1,95 @@
 [
  {
   "scored_at": "2026-11-13T18:55:00Z",
-  "as_of": "2026-12-06T21:19:08Z",
-  "days": 23.1,
+  "as_of": "2026-12-08T02:59:56Z",
+  "days": 24.3,
   "tokens": 154,
-  "priced": 153,
+  "priced": 151,
   "unpriced": [
+   "ORY",
+   "XAI",
    "paycash"
   ],
   "price_mismatch": [],
   "benchmarks": {
-   "BTC": -0.32378323931025343,
-   "ETH": -0.2561502397417065,
-   "All tokens (equal weight)": -0.27287950948238343,
-   "Rated tokens (equal weight)": -0.26240088839373094
+   "BTC": -0.3208045914543879,
+   "ETH": -0.2638903810197002,
+   "All tokens (equal weight)": -0.2878082787461918,
+   "Rated tokens (equal weight)": -0.2701229065254434
   },
-  "rank_correlation": 0.17664134563212155,
+  "rank_correlation": 0.14830439500813888,
   "labels": [
    {
     "group": "Value candidate",
     "tokens": 23,
     "priced": 23,
-    "avg_return": -0.273472,
-    "median_return": -0.261225,
-    "vs_basket": -0.000593,
+    "avg_return": -0.282376,
+    "median_return": -0.283471,
+    "vs_basket": 0.005432,
     "pct_up": 0.043478,
     "beat_basket": 0.521739,
-    "best": "LISTA +6%",
+    "best": "LISTA +7%",
     "worst": "FLIP -57%"
    },
    {
     "group": "Value trap risk",
     "tokens": 4,
     "priced": 4,
-    "avg_return": -0.239134,
-    "median_return": -0.152265,
-    "vs_basket": 0.033746,
+    "avg_return": -0.234929,
+    "median_return": -0.142893,
+    "vs_basket": 0.05288,
     "pct_up": 0.0,
     "beat_basket": 0.75,
     "best": "USUAL -12%",
-    "worst": "EDGE -53%"
+    "worst": "EDGE -54%"
    },
    {
     "group": "Good, priced in",
     "tokens": 14,
     "priced": 14,
-    "avg_return": -0.10912,
-    "median_return": -0.190579,
-    "vs_basket": 0.16376,
+    "avg_return": -0.134298,
+    "median_return": -0.205338,
+    "vs_basket": 0.15351,
     "pct_up": 0.214286,
     "beat_basket": 0.714286,
-    "best": "O +64%",
-    "worst": "LIT -34%"
+    "best": "O +68%",
+    "worst": "LIT -43%"
    },
    {
     "group": "Mixed",
     "tokens": 23,
     "priced": 23,
-    "avg_return": -0.310688,
-    "median_return": -0.295141,
-    "vs_basket": -0.037808,
+    "avg_return": -0.319379,
+    "median_return": -0.310828,
+    "vs_basket": -0.031571,
     "pct_up": 0.043478,
-    "beat_basket": 0.478261,
-    "best": "TREE +1%",
-    "worst": "WLFI -85%"
+    "beat_basket": 0.434783,
+    "best": "TREE +2%",
+    "worst": "WLFI -84%"
    },
    {
     "group": "Avoid",
     "tokens": 32,
     "priced": 32,
-    "avg_return": -0.289706,
-    "median_return": -0.3066,
-    "vs_basket": -0.016827,
+    "avg_return": -0.289735,
+    "median_return": -0.315048,
+    "vs_basket": -0.001927,
     "pct_up": 0.03125,
-    "beat_basket": 0.34375,
-    "best": "YB +18%",
-    "worst": "ZRO -56%"
+    "beat_basket": 0.375,
+    "best": "YB +27%",
+    "worst": "ZRO -59%"
    },
    {
     "group": "Unrated",
     "tokens": 58,
-    "priced": 57,
-    "avg_return": -0.290528,
-    "median_return": -0.299455,
-    "vs_basket": -0.017648,
-    "pct_up": 0.070175,
-    "beat_basket": 0.421053,
-    "best": "WELL +80%",
-    "worst": "ODOS -84%"
+    "priced": 55,
+    "avg_return": -0.318677,
+    "median_return": -0.279606,
+    "vs_basket": -0.030869,
+    "pct_up": 0.054545,
+    "beat_basket": 0.527273,
+    "best": "STREAM +12%",
+    "worst": "ODOS -99%"
    }
   ],
   "buckets": [
@@ -95,61 +97,61 @@
     "group": "Top 20%",
     "tokens": 20,
     "priced": 20,
-    "avg_return": -0.27113,
-    "median_return": -0.237789,
-    "vs_basket": 0.001749,
+    "avg_return": -0.289339,
+    "median_return": -0.269255,
+    "vs_basket": -0.001531,
     "pct_up": 0.0,
     "beat_basket": 0.55,
-    "best": "SSV -2%",
+    "best": "SSV -3%",
     "worst": "FLIP -57%"
    },
    {
     "group": "20-40%",
     "tokens": 19,
     "priced": 19,
-    "avg_return": -0.175207,
-    "median_return": -0.190844,
-    "vs_basket": 0.097672,
+    "avg_return": -0.178755,
+    "median_return": -0.206377,
+    "vs_basket": 0.109054,
     "pct_up": 0.210526,
     "beat_basket": 0.631579,
-    "best": "O +64%",
-    "worst": "CVX -48%"
+    "best": "O +68%",
+    "worst": "RAIL -49%"
    },
    {
     "group": "40-60%",
     "tokens": 19,
     "priced": 19,
-    "avg_return": -0.253199,
-    "median_return": -0.244213,
-    "vs_basket": 0.01968,
+    "avg_return": -0.265468,
+    "median_return": -0.298819,
+    "vs_basket": 0.02234,
     "pct_up": 0.052632,
-    "beat_basket": 0.526316,
-    "best": "DRV +21%",
-    "worst": "EDGE -53%"
+    "beat_basket": 0.473684,
+    "best": "DRV +10%",
+    "worst": "EDGE -54%"
    },
    {
     "group": "60-80%",
     "tokens": 19,
     "priced": 19,
-    "avg_return": -0.336842,
-    "median_return": -0.312975,
-    "vs_basket": -0.063962,
+    "avg_return": -0.336854,
+    "median_return": -0.313983,
+    "vs_basket": -0.049046,
     "pct_up": 0.0,
-    "beat_basket": 0.368421,
+    "beat_basket": 0.421053,
     "best": "APEX -13%",
-    "worst": "WLFI -85%"
+    "worst": "WLFI -84%"
    },
    {
     "group": "Bottom 20%",
     "tokens": 19,
     "priced": 19,
-    "avg_return": -0.275167,
-    "median_return": -0.300225,
-    "vs_basket": -0.002287,
+    "avg_return": -0.279187,
+    "median_return": -0.316113,
+    "vs_basket": 0.008621,
     "pct_up": 0.052632,
     "beat_basket": 0.368421,
-    "best": "YB +18%",
-    "worst": "ZRO -56%"
+    "best": "YB +27%",
+    "worst": "ZRO -59%"
    }
   ],
   "paths": {
@@ -178,7 +180,8 @@
     "2026-12-04T00:00Z",
     "2026-12-05T00:00Z",
     "2026-12-06T00:00Z",
-    "2026-12-06T21:19Z"
+    "2026-12-07T00:00Z",
+    "2026-12-08T02:59Z"
    ],
    "Value candidate": [
     0.0,
@@ -205,7 +208,8 @@
     -0.2393604136238279,
     -0.3228115498390687,
     -0.27121193668068966,
-    -0.2734721677973298
+    -0.27962480314723087,
+    -0.2823763290811812
    ],
    "Value trap risk": [
     0.0,
@@ -232,7 +236,8 @@
     -0.220101860697408,
     -0.29061198594520704,
     -0.24125904628636938,
-    -0.23913392469793318
+    -0.23496951321334625,
+    -0.2349286872842085
    ],
    "Good, priced in": [
     0.0,
@@ -258,8 +263,9 @@
     -0.09357652628024919,
     -0.1200897596496693,
     -0.14287700653565075,
-    -0.10949780027471304,
-    -0.10911954555623996
+    -0.10940870729592932,
+    -0.12327486915541937,
+    -0.13429804398391335
    ],
    "Mixed": [
     0.0,
@@ -285,8 +291,9 @@
     -0.2123775683894054,
     -0.25164091618517764,
     -0.3455856636312399,
-    -0.3133957627998697,
-    -0.31068795675843186
+    -0.31337868752550274,
+    -0.31778427975723217,
+    -0.31937926272246253
    ],
    "Avoid": [
     0.0,
@@ -312,62 +319,65 @@
     -0.197161103138642,
     -0.23928204950809595,
     -0.3276079984332474,
-    -0.29309795116236864,
-    -0.28970603388864263
+    -0.2930638829742573,
+    -0.28632740944274593,
+    -0.2897354078139731
    ],
    "Unrated": [
     0.0,
-    -0.08320581045039016,
-    -0.08266453855316942,
-    -0.08417391747216317,
-    -0.09959402731073842,
-    -0.11912657303683918,
-    -0.12281574255430658,
-    -0.20463000992039776,
-    -0.1922120536861324,
-    -0.14960149932226585,
-    -0.1617205720887368,
-    -0.20491966462742695,
-    -0.21791307963312465,
-    -0.2038487618685175,
-    -0.19530981421924493,
-    -0.2018943162047197,
-    -0.1847090716280234,
-    -0.20623835100913906,
-    -0.16701012136473695,
-    -0.18405126153026788,
-    -0.24095131781047363,
-    -0.24762035368955843,
-    -0.3601518569862052,
-    -0.29118340494086464,
-    -0.2905277134211666
+    -0.0846423157921722,
+    -0.08422172815255043,
+    -0.08580617178800086,
+    -0.10214308151985722,
+    -0.1222801089582845,
+    -0.12580642323720623,
+    -0.20992810344318935,
+    -0.19680631419095418,
+    -0.15261331313043666,
+    -0.16578474380655392,
+    -0.20931165222963127,
+    -0.22263566117304853,
+    -0.20833033762317182,
+    -0.19966071349385944,
+    -0.20557847487277076,
+    -0.18760946962332203,
+    -0.2099216318910238,
+    -0.16960546524751222,
+    -0.18726455646790752,
+    -0.24549628998551332,
+    -0.25083027922451917,
+    -0.36634313963686754,
+    -0.29571113426005735,
+    -0.31612260408783827,
+    -0.3186772920769527
    ],
    "All tokens (equal weight)": [
     0.0,
-    -0.08410042876374745,
-    -0.0878382420356088,
-    -0.08470899768771809,
-    -0.0955762643235511,
-    -0.10302336863861822,
-    -0.10662578252864331,
-    -0.17821508541676417,
-    -0.16763247712677326,
-    -0.1463523294881893,
-    -0.1390511793608711,
-    -0.174874953262236,
-    -0.1776938074053666,
-    -0.16123961170302376,
-    -0.15430587072933047,
-    -0.17030596688792762,
-    -0.1595900104990607,
-    -0.17060691067387465,
-    -0.13540892326675077,
-    -0.1574492590445067,
-    -0.20793232485937407,
-    -0.23285019874546428,
-    -0.32384296564166437,
-    -0.27399066010372164,
-    -0.27287950948238343
+    -0.0846355084354344,
+    -0.08847395617422359,
+    -0.08531061456058023,
+    -0.09645151237339983,
+    -0.1039587200749298,
+    -0.10750066675055163,
+    -0.17979498803097788,
+    -0.16898032596549167,
+    -0.14740631240064783,
+    -0.1402312499504354,
+    -0.17607674064893042,
+    -0.178881247406958,
+    -0.16230761412802377,
+    -0.1553475367765091,
+    -0.17122949025288933,
+    -0.1603137440585541,
+    -0.17147656344098147,
+    -0.13593568828235786,
+    -0.1582673200815839,
+    -0.20915044064563226,
+    -0.23382374572913744,
+    -0.32561715612575276,
+    -0.2753940336656312,
+    -0.2844725526809992,
+    -0.2878082787461918
    ],
    "BTC": [
     0.0,
@@ -393,8 +403,9 @@
     -0.24640027483429672,
     -0.2838795409167806,
     -0.36806715034189164,
-    -0.3329001657243903,
-    -0.32378323931025343
+    -0.33260395950843535,
+    -0.3080402220446795,
+    -0.3208045914543879
    ],
    "ETH": [
     0.0,
@@ -420,8 +431,9 @@
     -0.18735431025609994,
     -0.20509628420891646,
     -0.31620879809697966,
-    -0.2579846238676665,
-    -0.2561502397417065
+    -0.2576307223136721,
+    -0.2474030994463522,
+    -0.2638903810197002
    ]
   },
   "tokens_detail": [
@@ -435,8 +447,8 @@
     "value_score": 86.912371,
     "p_s": 2.256821,
     "start_price": 7.737952,
-    "end_price": 6.927863,
-    "return": -0.10469,
+    "end_price": 6.863622,
+    "return": -0.112992,
     "price_check": true
    },
    {
@@ -449,8 +461,8 @@
     "value_score": 83.136546,
     "p_s": 2.431211,
     "start_price": 0.003497,
-    "end_price": 0.002372,
-    "return": -0.321792,
+    "end_price": 0.002324,
+    "return": -0.335435,
     "price_check": true
    },
    {
@@ -463,8 +475,8 @@
     "value_score": 79.324935,
     "p_s": 1.229121,
     "start_price": 95.934673,
-    "end_price": 78.387342,
-    "return": -0.182909,
+    "end_price": 68.739933,
+    "return": -0.283471,
     "price_check": true
    },
    {
@@ -478,7 +490,7 @@
     "p_s": 7.435102,
     "start_price": 3e-06,
     "end_price": 2e-06,
-    "return": -0.318388,
+    "return": -0.293474,
     "price_check": true
    },
    {
@@ -491,8 +503,8 @@
     "value_score": 76.715252,
     "p_s": 2.498053,
     "start_price": 0.02124,
-    "end_price": 0.017358,
-    "return": -0.182795,
+    "end_price": 0.016825,
+    "return": -0.207897,
     "price_check": true
    },
    {
@@ -505,8 +517,8 @@
     "value_score": 74.135914,
     "p_s": 3.413184,
     "start_price": 0.186239,
-    "end_price": 0.156246,
-    "return": -0.161044,
+    "end_price": 0.150498,
+    "return": -0.19191,
     "price_check": true
    },
    {
@@ -519,8 +531,8 @@
     "value_score": 73.847078,
     "p_s": 6.123738,
     "start_price": 1.238472,
-    "end_price": 1.104522,
-    "return": -0.108158,
+    "end_price": 1.051179,
+    "return": -0.151229,
     "price_check": true
    },
    {
@@ -533,8 +545,8 @@
     "value_score": 72.894827,
     "p_s": 7.754652,
     "start_price": 0.421634,
-    "end_price": 0.18042,
-    "return": -0.572092,
+    "end_price": 0.179789,
+    "return": -0.57359,
     "price_check": true
    },
    {
@@ -547,8 +559,8 @@
     "value_score": 71.396958,
     "p_s": 8.630732,
     "start_price": 1.509263,
-    "end_price": 1.238803,
-    "return": -0.1792,
+    "end_price": 1.187173,
+    "return": -0.213408,
     "price_check": true
    },
    {
@@ -561,8 +573,8 @@
     "value_score": 71.228889,
     "p_s": 8.882184,
     "start_price": 1.735419,
-    "end_price": 1.370786,
-    "return": -0.210113,
+    "end_price": 1.320819,
+    "return": -0.238905,
     "price_check": true
    },
    {
@@ -575,8 +587,8 @@
     "value_score": 70.117804,
     "p_s": 1.952916,
     "start_price": 0.000236,
-    "end_price": 0.000187,
-    "return": -0.209657,
+    "end_price": 0.000179,
+    "return": -0.244196,
     "price_check": true
    },
    {
@@ -589,8 +601,8 @@
     "value_score": 70.070549,
     "p_s": 3.056669,
     "start_price": 0.135275,
-    "end_price": 0.060427,
-    "return": -0.5533,
+    "end_price": 0.057742,
+    "return": -0.573151,
     "price_check": true
    },
    {
@@ -603,8 +615,8 @@
     "value_score": 69.496189,
     "p_s": 8.482278,
     "start_price": 0.480378,
-    "end_price": 0.328087,
-    "return": -0.317023,
+    "end_price": 0.311059,
+    "return": -0.352471,
     "price_check": true
    },
    {
@@ -617,8 +629,8 @@
     "value_score": 67.462125,
     "p_s": 6.732295,
     "start_price": 0.3841,
-    "end_price": 0.231795,
-    "return": -0.396525,
+    "end_price": 0.234097,
+    "return": -0.39053,
     "price_check": true
    },
    {
@@ -631,8 +643,8 @@
     "value_score": 67.203157,
     "p_s": 26.400557,
     "start_price": 5.811631,
-    "end_price": 4.036462,
-    "return": -0.305451,
+    "end_price": 3.901954,
+    "return": -0.328596,
     "price_check": true
    },
    {
@@ -645,8 +657,8 @@
     "value_score": 66.660742,
     "p_s": 1.152907,
     "start_price": 0.204534,
-    "end_price": 0.136229,
-    "return": -0.333952,
+    "end_price": 0.126461,
+    "return": -0.381709,
     "price_check": true
    },
    {
@@ -659,8 +671,8 @@
     "value_score": 66.090103,
     "p_s": 8.064738,
     "start_price": 2.530495,
-    "end_price": 1.988076,
-    "return": -0.214353,
+    "end_price": 2.024493,
+    "return": -0.199962,
     "price_check": true
    },
    {
@@ -673,8 +685,8 @@
     "value_score": 66.055552,
     "p_s": 8.719553,
     "start_price": 2.04214,
-    "end_price": 1.992735,
-    "return": -0.024193,
+    "end_price": 1.978456,
+    "return": -0.031185,
     "price_check": true
    },
    {
@@ -687,8 +699,8 @@
     "value_score": 65.812809,
     "p_s": 3.066294,
     "start_price": 0.287438,
-    "end_price": 0.153564,
-    "return": -0.46575,
+    "end_price": 0.164522,
+    "return": -0.427628,
     "price_check": true
    },
    {
@@ -701,8 +713,8 @@
     "value_score": 65.203025,
     "p_s": 6.446909,
     "start_price": 0.015705,
-    "end_price": 0.011603,
-    "return": -0.261225,
+    "end_price": 0.0117,
+    "return": -0.255039,
     "price_check": true
    },
    {
@@ -715,8 +727,8 @@
     "value_score": 64.934629,
     "p_s": 5.894828,
     "start_price": 4.72683,
-    "end_price": 2.529986,
-    "return": -0.46476,
+    "end_price": 2.731058,
+    "return": -0.422222,
     "price_check": true
    },
    {
@@ -729,8 +741,8 @@
     "value_score": 64.756276,
     "p_s": 8.28051,
     "start_price": 0.057699,
-    "end_price": 0.04489,
-    "return": -0.221989,
+    "end_price": 0.045012,
+    "return": -0.219871,
     "price_check": true
    },
    {
@@ -743,8 +755,8 @@
     "value_score": 63.946574,
     "p_s": 8.049787,
     "start_price": 0.11471,
-    "end_price": 0.062952,
-    "return": -0.451206,
+    "end_price": 0.069646,
+    "return": -0.392855,
     "price_check": true
    },
    {
@@ -757,8 +769,8 @@
     "value_score": 63.639996,
     "p_s": 3.840303,
     "start_price": 0.07771,
-    "end_price": 0.064266,
-    "return": -0.173002,
+    "end_price": 0.063507,
+    "return": -0.182773,
     "price_check": true
    },
    {
@@ -771,8 +783,8 @@
     "value_score": 63.409686,
     "p_s": 19.55157,
     "start_price": 72.87775,
-    "end_price": 62.44204,
-    "return": -0.143195,
+    "end_price": 57.988867,
+    "return": -0.204299,
     "price_check": true
    },
    {
@@ -785,8 +797,8 @@
     "value_score": 63.15539,
     "p_s": 19.886601,
     "start_price": 0.554495,
-    "end_price": 0.446046,
-    "return": -0.195581,
+    "end_price": 0.441758,
+    "return": -0.203314,
     "price_check": true
    },
    {
@@ -799,8 +811,8 @@
     "value_score": 60.983305,
     "p_s": 4.575899,
     "start_price": 0.5174,
-    "end_price": 0.84645,
-    "return": 0.635969,
+    "end_price": 0.87116,
+    "return": 0.683726,
     "price_check": true
    },
    {
@@ -813,8 +825,8 @@
     "value_score": 59.816163,
     "p_s": 209.658137,
     "start_price": 3.515253,
-    "end_price": 2.94699,
-    "return": -0.161656,
+    "end_price": 2.896739,
+    "return": -0.175952,
     "price_check": true
    },
    {
@@ -827,8 +839,8 @@
     "value_score": 59.758528,
     "p_s": 5.392314,
     "start_price": 0.074078,
-    "end_price": 0.078391,
-    "return": 0.058223,
+    "end_price": 0.079632,
+    "return": 0.074977,
     "price_check": true
    },
    {
@@ -841,8 +853,8 @@
     "value_score": 59.425833,
     "p_s": 9.524808,
     "start_price": 0.26214,
-    "end_price": 0.212112,
-    "return": -0.190844,
+    "end_price": 0.199744,
+    "return": -0.238025,
     "price_check": true
    },
    {
@@ -855,8 +867,8 @@
     "value_score": 58.326855,
     "p_s": 13.76882,
     "start_price": 1.611,
-    "end_price": 0.831264,
-    "return": -0.484008,
+    "end_price": 0.861,
+    "return": -0.465549,
     "price_check": true
    },
    {
@@ -869,8 +881,8 @@
     "value_score": 57.543432,
     "p_s": 7.119531,
     "start_price": 0.304505,
-    "end_price": 0.199923,
-    "return": -0.343449,
+    "end_price": 0.196547,
+    "return": -0.354537,
     "price_check": true
    },
    {
@@ -883,8 +895,8 @@
     "value_score": 57.202495,
     "p_s": 14.672441,
     "start_price": 0.159059,
-    "end_price": 0.160391,
-    "return": 0.008374,
+    "end_price": 0.161755,
+    "return": 0.016954,
     "price_check": true
    },
    {
@@ -897,8 +909,8 @@
     "value_score": 57.104336,
     "p_s": 4.90394,
     "start_price": 0.01122,
-    "end_price": 0.009861,
-    "return": -0.121082,
+    "end_price": 0.009895,
+    "return": -0.118087,
     "price_check": true
    },
    {
@@ -911,8 +923,8 @@
     "value_score": 56.809221,
     "p_s": 13.83411,
     "start_price": 3.233548,
-    "end_price": 2.137149,
-    "return": -0.33907,
+    "end_price": 1.848304,
+    "return": -0.428397,
     "price_check": true
    },
    {
@@ -925,8 +937,8 @@
     "value_score": 56.654866,
     "p_s": 81.578934,
     "start_price": 19.293427,
-    "end_price": 23.50418,
-    "return": 0.218248,
+    "end_price": 23.428711,
+    "return": 0.214336,
     "price_check": true
    },
    {
@@ -939,8 +951,8 @@
     "value_score": 56.048538,
     "p_s": 14.872587,
     "start_price": 0.221998,
-    "end_price": 0.1808,
-    "return": -0.185578,
+    "end_price": 0.176182,
+    "return": -0.206377,
     "price_check": true
    },
    {
@@ -953,8 +965,8 @@
     "value_score": 54.907844,
     "p_s": 24.137795,
     "start_price": 1.740794,
-    "end_price": 0.903932,
-    "return": -0.480736,
+    "end_price": 0.89509,
+    "return": -0.485815,
     "price_check": true
    },
    {
@@ -967,8 +979,8 @@
     "value_score": 54.353924,
     "p_s": 171.019205,
     "start_price": 1.517618,
-    "end_price": 1.07205,
-    "return": -0.293597,
+    "end_price": 1.080157,
+    "return": -0.288255,
     "price_check": true
    },
    {
@@ -981,8 +993,8 @@
     "value_score": 53.863966,
     "p_s": 1.749124,
     "start_price": 0.004394,
-    "end_price": 0.003402,
-    "return": -0.225853,
+    "end_price": 0.003396,
+    "return": -0.227136,
     "price_check": true
    },
    {
@@ -995,8 +1007,8 @@
     "value_score": 53.276855,
     "p_s": 2.869212,
     "start_price": 0.103765,
-    "end_price": 0.07883,
-    "return": -0.240305,
+    "end_price": 0.079138,
+    "return": -0.237336,
     "price_check": true
    },
    {
@@ -1009,8 +1021,8 @@
     "value_score": 52.816909,
     "p_s": 1.260328,
     "start_price": 8.39,
-    "end_price": 5.69,
-    "return": -0.321812,
+    "end_price": 5.775,
+    "return": -0.311681,
     "price_check": true
    },
    {
@@ -1023,8 +1035,8 @@
     "value_score": 52.724982,
     "p_s": 13.480143,
     "start_price": 0.013248,
-    "end_price": 0.013238,
-    "return": -0.000729,
+    "end_price": 0.01306,
+    "return": -0.014201,
     "price_check": true
    },
    {
@@ -1037,8 +1049,8 @@
     "value_score": 52.679797,
     "p_s": 3.749686,
     "start_price": 0.291634,
-    "end_price": 0.270061,
-    "return": -0.073975,
+    "end_price": 0.285738,
+    "return": -0.020217,
     "price_check": true
    },
    {
@@ -1051,8 +1063,8 @@
     "value_score": 51.395532,
     "p_s": 3.148432,
     "start_price": 0.020471,
-    "end_price": 0.014117,
-    "return": -0.310378,
+    "end_price": 0.014108,
+    "return": -0.310828,
     "price_check": true
    },
    {
@@ -1065,8 +1077,8 @@
     "value_score": 51.045877,
     "p_s": 24.238095,
     "start_price": 0.231435,
-    "end_price": 0.128886,
-    "return": -0.4431,
+    "end_price": 0.129099,
+    "return": -0.442178,
     "price_check": true
    },
    {
@@ -1079,8 +1091,8 @@
     "value_score": 50.875194,
     "p_s": 132.554606,
     "start_price": 0.015062,
-    "end_price": 0.012799,
-    "return": -0.150256,
+    "end_price": 0.012817,
+    "return": -0.149005,
     "price_check": true
    },
    {
@@ -1093,8 +1105,8 @@
     "value_score": 50.634252,
     "p_s": 3.933075,
     "start_price": 0.332098,
-    "end_price": 0.155779,
-    "return": -0.530923,
+    "end_price": 0.154146,
+    "return": -0.535841,
     "price_check": true
    },
    {
@@ -1107,8 +1119,8 @@
     "value_score": 49.397669,
     "p_s": 23.496357,
     "start_price": 0.091382,
-    "end_price": 0.053976,
-    "return": -0.40934,
+    "end_price": 0.052882,
+    "return": -0.421311,
     "price_check": true
    },
    {
@@ -1121,8 +1133,8 @@
     "value_score": 48.794079,
     "p_s": 5.414699,
     "start_price": 0.164381,
-    "end_price": 0.139332,
-    "return": -0.152384,
+    "end_price": 0.137889,
+    "return": -0.161163,
     "price_check": true
    },
    {
@@ -1135,8 +1147,8 @@
     "value_score": 48.596317,
     "p_s": 3.717394,
     "start_price": 0.0999,
-    "end_price": 0.082602,
-    "return": -0.173155,
+    "end_price": 0.084103,
+    "return": -0.158133,
     "price_check": true
    },
    {
@@ -1149,8 +1161,8 @@
     "value_score": 48.234813,
     "p_s": 52.267024,
     "start_price": 0.296695,
-    "end_price": 0.35845,
-    "return": 0.208143,
+    "end_price": 0.326076,
+    "return": 0.099028,
     "price_check": true
    },
    {
@@ -1163,8 +1175,8 @@
     "value_score": 48.113614,
     "p_s": 6.790325,
     "start_price": 0.08121,
-    "end_price": 0.04192,
-    "return": -0.483811,
+    "end_price": 0.044529,
+    "return": -0.451684,
     "price_check": true
    },
    {
@@ -1177,8 +1189,8 @@
     "value_score": 47.952955,
     "p_s": 134.151925,
     "start_price": 10.013404,
-    "end_price": 7.567996,
-    "return": -0.244213,
+    "end_price": 7.386234,
+    "return": -0.262365,
     "price_check": true
    },
    {
@@ -1191,8 +1203,8 @@
     "value_score": 47.683452,
     "p_s": 12.701502,
     "start_price": 0.578973,
-    "end_price": 0.379164,
-    "return": -0.345109,
+    "end_price": 0.362217,
+    "return": -0.374379,
     "price_check": true
    },
    {
@@ -1205,8 +1217,8 @@
     "value_score": 47.43549,
     "p_s": 13.433044,
     "start_price": 0.068532,
-    "end_price": 0.041563,
-    "return": -0.393524,
+    "end_price": 0.040095,
+    "return": -0.414953,
     "price_check": true
    },
    {
@@ -1219,8 +1231,8 @@
     "value_score": 46.219069,
     "p_s": 6.693811,
     "start_price": 0.03658,
-    "end_price": 0.028353,
-    "return": -0.224918,
+    "end_price": 0.025649,
+    "return": -0.298819,
     "price_check": true
    },
    {
@@ -1233,8 +1245,8 @@
     "value_score": 45.990837,
     "p_s": 23.824909,
     "start_price": 0.296347,
-    "end_price": 0.208883,
-    "return": -0.295141,
+    "end_price": 0.192123,
+    "return": -0.351694,
     "price_check": true
    },
    {
@@ -1247,8 +1259,8 @@
     "value_score": 45.936423,
     "p_s": 47.149919,
     "start_price": 19.722037,
-    "end_price": 11.285004,
-    "return": -0.427797,
+    "end_price": 11.381116,
+    "return": -0.422924,
     "price_check": true
    },
    {
@@ -1261,8 +1273,8 @@
     "value_score": 45.876434,
     "p_s": 8.692987,
     "start_price": 0.001772,
-    "end_price": 0.001397,
-    "return": -0.21149,
+    "end_price": 0.001452,
+    "return": -0.180884,
     "price_check": true
    },
    {
@@ -1275,8 +1287,8 @@
     "value_score": 44.938572,
     "p_s": 64.139236,
     "start_price": 0.144912,
-    "end_price": 0.110442,
-    "return": -0.237867,
+    "end_price": 0.105678,
+    "return": -0.270747,
     "price_check": true
    },
    {
@@ -1289,8 +1301,8 @@
     "value_score": 44.62728,
     "p_s": 13.161785,
     "start_price": 0.169923,
-    "end_price": 0.122193,
-    "return": -0.280891,
+    "end_price": 0.124888,
+    "return": -0.265029,
     "price_check": true
    },
    {
@@ -1303,8 +1315,8 @@
     "value_score": 44.561873,
     "p_s": 11.225662,
     "start_price": 0.160374,
-    "end_price": 0.139305,
-    "return": -0.131376,
+    "end_price": 0.139902,
+    "return": -0.127654,
     "price_check": true
    },
    {
@@ -1317,8 +1329,8 @@
     "value_score": 44.558821,
     "p_s": 6.132906,
     "start_price": 0.04409,
-    "end_price": 0.030291,
-    "return": -0.312975,
+    "end_price": 0.030246,
+    "return": -0.313983,
     "price_check": true
    },
    {
@@ -1331,8 +1343,8 @@
     "value_score": 44.549116,
     "p_s": 11.001325,
     "start_price": 0.04746,
-    "end_price": 0.007334,
-    "return": -0.84548,
+    "end_price": 0.007437,
+    "return": -0.843305,
     "price_check": true
    },
    {
@@ -1345,8 +1357,8 @@
     "value_score": 43.561494,
     "p_s": 100.765052,
     "start_price": 51.457939,
-    "end_price": 44.45575,
-    "return": -0.136076,
+    "end_price": 43.316476,
+    "return": -0.158216,
     "price_check": true
    },
    {
@@ -1359,8 +1371,8 @@
     "value_score": 42.311786,
     "p_s": 11.848047,
     "start_price": 0.018418,
-    "end_price": 0.013054,
-    "return": -0.291251,
+    "end_price": 0.013015,
+    "return": -0.293372,
     "price_check": true
    },
    {
@@ -1373,8 +1385,8 @@
     "value_score": 41.487327,
     "p_s": 40.874673,
     "start_price": 1.546042,
-    "end_price": 0.989562,
-    "return": -0.359938,
+    "end_price": 0.939267,
+    "return": -0.39247,
     "price_check": true
    },
    {
@@ -1387,8 +1399,8 @@
     "value_score": 41.472835,
     "p_s": 12.525272,
     "start_price": 0.085652,
-    "end_price": 0.04721,
-    "return": -0.44882,
+    "end_price": 0.050191,
+    "return": -0.414012,
     "price_check": true
    },
    {
@@ -1401,8 +1413,8 @@
     "value_score": 41.453497,
     "p_s": 76.794827,
     "start_price": 0.063752,
-    "end_price": 0.042486,
-    "return": -0.33357,
+    "end_price": 0.040804,
+    "return": -0.359956,
     "price_check": true
    },
    {
@@ -1415,8 +1427,8 @@
     "value_score": 41.110904,
     "p_s": 7.989209,
     "start_price": 0.004424,
-    "end_price": 0.0028,
-    "return": -0.366986,
+    "end_price": 0.002888,
+    "return": -0.347226,
     "price_check": true
    },
    {
@@ -1429,8 +1441,8 @@
     "value_score": 41.096901,
     "p_s": 19.187251,
     "start_price": 1.919901,
-    "end_price": 1.008856,
-    "return": -0.474527,
+    "end_price": 1.034096,
+    "return": -0.46138,
     "price_check": true
    },
    {
@@ -1443,8 +1455,8 @@
     "value_score": 40.408596,
     "p_s": 28.451353,
     "start_price": 112.37026,
-    "end_price": 85.047334,
-    "return": -0.243151,
+    "end_price": 85.25345,
+    "return": -0.241317,
     "price_check": true
    },
    {
@@ -1457,8 +1469,8 @@
     "value_score": 39.510072,
     "p_s": 23.102783,
     "start_price": 0.30752,
-    "end_price": 0.163378,
-    "return": -0.468725,
+    "end_price": 0.159176,
+    "return": -0.482389,
     "price_check": true
    },
    {
@@ -1471,8 +1483,8 @@
     "value_score": 38.193482,
     "p_s": 4.386847,
     "start_price": 0.002331,
-    "end_price": 0.001787,
-    "return": -0.233371,
+    "end_price": 0.00184,
+    "return": -0.21057,
     "price_check": true
    },
    {
@@ -1486,7 +1498,7 @@
     "p_s": 186.380255,
     "start_price": 4e-06,
     "end_price": 3e-06,
-    "return": -0.198559,
+    "return": -0.222165,
     "price_check": true
    },
    {
@@ -1499,8 +1511,8 @@
     "value_score": 37.801178,
     "p_s": 13.171969,
     "start_price": 0.081716,
-    "end_price": 0.049263,
-    "return": -0.397138,
+    "end_price": 0.049631,
+    "return": -0.392634,
     "price_check": true
    },
    {
@@ -1513,8 +1525,8 @@
     "value_score": 36.943425,
     "p_s": 32.114935,
     "start_price": 0.106479,
-    "end_price": 0.099772,
-    "return": -0.062981,
+    "end_price": 0.100083,
+    "return": -0.060068,
     "price_check": true
    },
    {
@@ -1527,8 +1539,8 @@
     "value_score": 34.237498,
     "p_s": 18.28731,
     "start_price": 0.047936,
-    "end_price": 0.05662,
-    "return": 0.181147,
+    "end_price": 0.060912,
+    "return": 0.270695,
     "price_check": true
    },
    {
@@ -1541,8 +1553,8 @@
     "value_score": 32.208636,
     "p_s": 50.838028,
     "start_price": 3.506177,
-    "end_price": 1.884215,
-    "return": -0.462601,
+    "end_price": 1.880363,
+    "return": -0.4637,
     "price_check": true
    },
    {
@@ -1555,8 +1567,8 @@
     "value_score": 31.831732,
     "p_s": 23.451553,
     "start_price": 0.029718,
-    "end_price": 0.019271,
-    "return": -0.351521,
+    "end_price": 0.018907,
+    "return": -0.363794,
     "price_check": true
    },
    {
@@ -1569,8 +1581,8 @@
     "value_score": 29.983919,
     "p_s": 95.344115,
     "start_price": 0.759259,
-    "end_price": 0.517542,
-    "return": -0.318359,
+    "end_price": 0.519247,
+    "return": -0.316113,
     "price_check": true
    },
    {
@@ -1583,8 +1595,8 @@
     "value_score": 29.432594,
     "p_s": 129.117382,
     "start_price": 15.679323,
-    "end_price": 14.157234,
-    "return": -0.097076,
+    "end_price": 14.166651,
+    "return": -0.096476,
     "price_check": true
    },
    {
@@ -1597,8 +1609,8 @@
     "value_score": 29.404334,
     "p_s": 17.422407,
     "start_price": 0.031391,
-    "end_price": 0.019743,
-    "return": -0.371085,
+    "end_price": 0.020782,
+    "return": -0.337975,
     "price_check": true
    },
    {
@@ -1611,8 +1623,8 @@
     "value_score": 29.010385,
     "p_s": 9.809996,
     "start_price": 0.044135,
-    "end_price": 0.035319,
-    "return": -0.199754,
+    "end_price": 0.035542,
+    "return": -0.194689,
     "price_check": true
    },
    {
@@ -1625,8 +1637,8 @@
     "value_score": 28.50997,
     "p_s": 1116.600043,
     "start_price": 0.809141,
-    "end_price": 0.591176,
-    "return": -0.269378,
+    "end_price": 0.590239,
+    "return": -0.270536,
     "price_check": true
    },
    {
@@ -1639,8 +1651,8 @@
     "value_score": 26.991541,
     "p_s": 55.968139,
     "start_price": 4.286096,
-    "end_price": 2.868632,
-    "return": -0.330712,
+    "end_price": 2.806405,
+    "return": -0.345231,
     "price_check": true
    },
    {
@@ -1653,8 +1665,8 @@
     "value_score": 24.133933,
     "p_s": 110.601704,
     "start_price": 0.894,
-    "end_price": 0.8001,
-    "return": -0.105034,
+    "end_price": 0.7325,
+    "return": -0.180649,
     "price_check": true
    },
    {
@@ -1667,8 +1679,8 @@
     "value_score": 23.499446,
     "p_s": 213.019803,
     "start_price": 0.521513,
-    "end_price": 0.269261,
-    "return": -0.483691,
+    "end_price": 0.263794,
+    "return": -0.494175,
     "price_check": true
    },
    {
@@ -1681,8 +1693,8 @@
     "value_score": 22.830028,
     "p_s": 70.891357,
     "start_price": 13.172004,
-    "end_price": 9.258685,
-    "return": -0.297094,
+    "end_price": 8.876982,
+    "return": -0.326072,
     "price_check": true
    },
    {
@@ -1695,8 +1707,8 @@
     "value_score": 21.576365,
     "p_s": 42.334667,
     "start_price": 0.433903,
-    "end_price": 0.319344,
-    "return": -0.26402,
+    "end_price": 0.318765,
+    "return": -0.265353,
     "price_check": true
    },
    {
@@ -1709,8 +1721,8 @@
     "value_score": 20.37682,
     "p_s": 119.925666,
     "start_price": 0.0938,
-    "end_price": 0.066151,
-    "return": -0.294761,
+    "end_price": 0.063462,
+    "return": -0.323428,
     "price_check": true
    },
    {
@@ -1723,8 +1735,8 @@
     "value_score": 18.80476,
     "p_s": 93.835101,
     "start_price": 0.00324,
-    "end_price": 0.002267,
-    "return": -0.300225,
+    "end_price": 0.002298,
+    "return": -0.290698,
     "price_check": true
    },
    {
@@ -1737,8 +1749,8 @@
     "value_score": 15.1789,
     "p_s": 3774.256401,
     "start_price": 0.136936,
-    "end_price": 0.092328,
-    "return": -0.325756,
+    "end_price": 0.088831,
+    "return": -0.351298,
     "price_check": true
    },
    {
@@ -1751,8 +1763,8 @@
     "value_score": 11.631501,
     "p_s": 358.389098,
     "start_price": 0.018633,
-    "end_price": 0.0128,
-    "return": -0.313066,
+    "end_price": 0.01301,
+    "return": -0.301786,
     "price_check": true
    },
    {
@@ -1765,8 +1777,8 @@
     "value_score": 9.420565,
     "p_s": 827.378865,
     "start_price": 1.605238,
-    "end_price": 0.702777,
-    "return": -0.562197,
+    "end_price": 0.65299,
+    "return": -0.593213,
     "price_check": true
    },
    {
@@ -1779,8 +1791,8 @@
     "value_score": null,
     "p_s": 0.031713,
     "start_price": 2.2e-05,
-    "end_price": 9e-06,
-    "return": -0.613216,
+    "end_price": 1.1e-05,
+    "return": -0.512844,
     "price_check": true
    },
    {
@@ -1793,8 +1805,8 @@
     "value_score": null,
     "p_s": 0.038503,
     "start_price": 0.166327,
-    "end_price": 0.106383,
-    "return": -0.360401,
+    "end_price": 0.100955,
+    "return": -0.393033,
     "price_check": true
    },
    {
@@ -1807,8 +1819,8 @@
     "value_score": null,
     "p_s": 0.043116,
     "start_price": 0.593757,
-    "end_price": 0.256451,
-    "return": -0.568087,
+    "end_price": 0.207687,
+    "return": -0.650216,
     "price_check": true
    },
    {
@@ -1821,8 +1833,8 @@
     "value_score": null,
     "p_s": 0.089562,
     "start_price": 0.000511,
-    "end_price": 0.000422,
-    "return": -0.175724,
+    "end_price": 0.000391,
+    "return": -0.235934,
     "price_check": true
    },
    {
@@ -1835,8 +1847,8 @@
     "value_score": null,
     "p_s": 0.10459,
     "start_price": 0.04666,
-    "end_price": 0.027216,
-    "return": -0.416721,
+    "end_price": 0.025606,
+    "return": -0.451225,
     "price_check": true
    },
    {
@@ -1849,8 +1861,8 @@
     "value_score": null,
     "p_s": 0.144507,
     "start_price": 0.001126,
-    "end_price": 0.000417,
-    "return": -0.629652,
+    "end_price": 0.000345,
+    "return": -0.693916,
     "price_check": true
    },
    {
@@ -1863,8 +1875,8 @@
     "value_score": null,
     "p_s": 0.188327,
     "start_price": 0.002291,
-    "end_price": 0.00113,
-    "return": -0.506922,
+    "end_price": 0.000975,
+    "return": -0.574481,
     "price_check": true
    },
    {
@@ -1877,8 +1889,8 @@
     "value_score": null,
     "p_s": 0.188329,
     "start_price": 0.019213,
-    "end_price": 0.008084,
-    "return": -0.579257,
+    "end_price": 0.00809,
+    "return": -0.578944,
     "price_check": true
    },
    {
@@ -1891,8 +1903,8 @@
     "value_score": null,
     "p_s": 0.201635,
     "start_price": 0.013239,
-    "end_price": 0.009695,
-    "return": -0.267689,
+    "end_price": 0.00973,
+    "return": -0.265024,
     "price_check": true
    },
    {
@@ -1905,8 +1917,8 @@
     "value_score": null,
     "p_s": 0.244373,
     "start_price": 0.047079,
-    "end_price": 0.053394,
-    "return": 0.134141,
+    "end_price": 0.051604,
+    "return": 0.096132,
     "price_check": true
    },
    {
@@ -1919,8 +1931,8 @@
     "value_score": null,
     "p_s": 0.251102,
     "start_price": 0.000944,
-    "end_price": 0.000348,
-    "return": -0.631087,
+    "end_price": 0.00041,
+    "return": -0.566267,
     "price_check": true
    },
    {
@@ -1933,8 +1945,8 @@
     "value_score": null,
     "p_s": 0.31764,
     "start_price": 0.135556,
-    "end_price": 0.095906,
-    "return": -0.292502,
+    "end_price": 0.097911,
+    "return": -0.277705,
     "price_check": true
    },
    {
@@ -1947,8 +1959,8 @@
     "value_score": null,
     "p_s": 0.420763,
     "start_price": 0.02375,
-    "end_price": 0.015487,
-    "return": -0.347917,
+    "end_price": 0.01509,
+    "return": -0.364652,
     "price_check": true
    },
    {
@@ -1961,8 +1973,8 @@
     "value_score": null,
     "p_s": 0.424068,
     "start_price": 0.084498,
-    "end_price": 0.055706,
-    "return": -0.340741,
+    "end_price": 0.053419,
+    "return": -0.367802,
     "price_check": true
    },
    {
@@ -1975,8 +1987,8 @@
     "value_score": null,
     "p_s": 0.498799,
     "start_price": 0.014035,
-    "end_price": 0.009295,
-    "return": -0.337676,
+    "end_price": 0.008241,
+    "return": -0.412777,
     "price_check": true
    },
    {
@@ -1989,8 +2001,8 @@
     "value_score": null,
     "p_s": 0.507578,
     "start_price": 0.302097,
-    "end_price": 0.182543,
-    "return": -0.395746,
+    "end_price": 0.197488,
+    "return": -0.346277,
     "price_check": true
    },
    {
@@ -2003,8 +2015,8 @@
     "value_score": null,
     "p_s": 0.529019,
     "start_price": 0.003338,
-    "end_price": 0.001306,
-    "return": -0.608787,
+    "end_price": 0.001294,
+    "return": -0.612234,
     "price_check": true
    },
    {
@@ -2017,8 +2029,8 @@
     "value_score": null,
     "p_s": 0.587694,
     "start_price": 0.007925,
-    "end_price": 0.008861,
-    "return": 0.118143,
+    "end_price": 0.008904,
+    "return": 0.12351,
     "price_check": true
    },
    {
@@ -2031,8 +2043,8 @@
     "value_score": null,
     "p_s": 0.736058,
     "start_price": 0.002386,
-    "end_price": 0.001532,
-    "return": -0.357803,
+    "end_price": 0.001546,
+    "return": -0.351863,
     "price_check": true
    },
    {
@@ -2045,8 +2057,8 @@
     "value_score": null,
     "p_s": 0.768784,
     "start_price": 0.143185,
-    "end_price": 0.093489,
-    "return": -0.347077,
+    "end_price": 0.110399,
+    "return": -0.228977,
     "price_check": true
    },
    {
@@ -2059,8 +2071,8 @@
     "value_score": null,
     "p_s": 0.818446,
     "start_price": 0.004301,
-    "end_price": 0.002251,
-    "return": -0.476567,
+    "end_price": 0.002459,
+    "return": -0.428161,
     "price_check": true
    },
    {
@@ -2073,8 +2085,8 @@
     "value_score": null,
     "p_s": 0.896905,
     "start_price": 0.019934,
-    "end_price": 0.012573,
-    "return": -0.36927,
+    "end_price": 0.011726,
+    "return": -0.411754,
     "price_check": true
    },
    {
@@ -2087,8 +2099,8 @@
     "value_score": null,
     "p_s": 0.985965,
     "start_price": 15.092547,
-    "end_price": 11.869772,
-    "return": -0.213534,
+    "end_price": 11.342642,
+    "return": -0.248461,
     "price_check": true
    },
    {
@@ -2101,8 +2113,8 @@
     "value_score": null,
     "p_s": 1.155965,
     "start_price": 0.004758,
-    "end_price": 0.003822,
-    "return": -0.196849,
+    "end_price": 0.0036,
+    "return": -0.243381,
     "price_check": true
    },
    {
@@ -2115,8 +2127,8 @@
     "value_score": null,
     "p_s": 1.230951,
     "start_price": 0.016853,
-    "end_price": 0.0094,
-    "return": -0.442255,
+    "end_price": 0.009369,
+    "return": -0.444094,
     "price_check": true
    },
    {
@@ -2129,8 +2141,8 @@
     "value_score": null,
     "p_s": 1.296487,
     "start_price": 0.003372,
-    "end_price": 0.002912,
-    "return": -0.136511,
+    "end_price": 0.002591,
+    "return": -0.231726,
     "price_check": true
    },
    {
@@ -2143,8 +2155,8 @@
     "value_score": null,
     "p_s": 1.378923,
     "start_price": 0.001902,
-    "end_price": 0.001858,
-    "return": -0.023016,
+    "end_price": 0.001852,
+    "return": -0.026126,
     "price_check": true
    },
    {
@@ -2157,8 +2169,8 @@
     "value_score": null,
     "p_s": 1.514041,
     "start_price": 0.784943,
-    "end_price": 0.624177,
-    "return": -0.204812,
+    "end_price": 0.614199,
+    "return": -0.217524,
     "price_check": true
    },
    {
@@ -2171,8 +2183,8 @@
     "value_score": null,
     "p_s": 1.641219,
     "start_price": 0.012436,
-    "end_price": 0.00907,
-    "return": -0.270671,
+    "end_price": 0.009313,
+    "return": -0.251109,
     "price_check": true
    },
    {
@@ -2185,8 +2197,8 @@
     "value_score": null,
     "p_s": 1.818452,
     "start_price": 0.349049,
-    "end_price": 0.242785,
-    "return": -0.304439,
+    "end_price": 0.252949,
+    "return": -0.275321,
     "price_check": true
    },
    {
@@ -2199,8 +2211,8 @@
     "value_score": null,
     "p_s": 1.86923,
     "start_price": 0.006483,
-    "end_price": 0.004694,
-    "return": -0.275852,
+    "end_price": 0.004671,
+    "return": -0.279517,
     "price_check": true
    },
    {
@@ -2213,8 +2225,8 @@
     "value_score": null,
     "p_s": 2.121301,
     "start_price": 9.415597,
-    "end_price": 6.478923,
-    "return": -0.311895,
+    "end_price": 6.456195,
+    "return": -0.314308,
     "price_check": true
    },
    {
@@ -2227,8 +2239,8 @@
     "value_score": null,
     "p_s": 2.163524,
     "start_price": 0.01279,
-    "end_price": 0.010143,
-    "return": -0.207004,
+    "end_price": 0.009904,
+    "return": -0.225686,
     "price_check": true
    },
    {
@@ -2241,8 +2253,8 @@
     "value_score": null,
     "p_s": 2.322185,
     "start_price": 0.008372,
-    "end_price": 0.005577,
-    "return": -0.333821,
+    "end_price": 0.004616,
+    "return": -0.448616,
     "price_check": true
    },
    {
@@ -2255,8 +2267,8 @@
     "value_score": null,
     "p_s": 2.571022,
     "start_price": 0.038094,
-    "end_price": 0.034058,
-    "return": -0.105942,
+    "end_price": 0.032965,
+    "return": -0.134647,
     "price_check": true
    },
    {
@@ -2269,8 +2281,8 @@
     "value_score": null,
     "p_s": 2.592204,
     "start_price": 0.052589,
-    "end_price": 0.016583,
-    "return": -0.684665,
+    "end_price": 0.020914,
+    "return": -0.602315,
     "price_check": true
    },
    {
@@ -2283,8 +2295,8 @@
     "value_score": null,
     "p_s": 2.654761,
     "start_price": 0.005375,
-    "end_price": 0.004332,
-    "return": -0.194131,
+    "end_price": 0.004207,
+    "return": -0.217357,
     "price_check": true
    },
    {
@@ -2297,8 +2309,8 @@
     "value_score": null,
     "p_s": 3.270478,
     "start_price": 0.051169,
-    "end_price": 0.050798,
-    "return": -0.007255,
+    "end_price": 0.050297,
+    "return": -0.017035,
     "price_check": true
    },
    {
@@ -2311,8 +2323,8 @@
     "value_score": null,
     "p_s": 3.67575,
     "start_price": 0.007583,
-    "end_price": 0.005385,
-    "return": -0.289894,
+    "end_price": 0.005463,
+    "return": -0.279606,
     "price_check": true
    },
    {
@@ -2325,8 +2337,8 @@
     "value_score": null,
     "p_s": 3.954724,
     "start_price": 0.045717,
-    "end_price": 0.034481,
-    "return": -0.245784,
+    "end_price": 0.036155,
+    "return": -0.209163,
     "price_check": true
    },
    {
@@ -2339,8 +2351,8 @@
     "value_score": null,
     "p_s": 4.085198,
     "start_price": 0.442919,
-    "end_price": 0.29786,
-    "return": -0.327506,
+    "end_price": 0.291627,
+    "return": -0.34158,
     "price_check": true
    },
    {
@@ -2353,8 +2365,8 @@
     "value_score": null,
     "p_s": 4.167263,
     "start_price": 55.516467,
-    "end_price": 38.8918,
-    "return": -0.299455,
+    "end_price": 37.896413,
+    "return": -0.317384,
     "price_check": true
    },
    {
@@ -2367,8 +2379,8 @@
     "value_score": null,
     "p_s": 4.673027,
     "start_price": 0.000129,
-    "end_price": 8.6e-05,
-    "return": -0.336675,
+    "end_price": null,
+    "return": null,
     "price_check": true
    },
    {
@@ -2381,8 +2393,8 @@
     "value_score": null,
     "p_s": 5.386913,
     "start_price": 0.032991,
-    "end_price": 0.018843,
-    "return": -0.428828,
+    "end_price": 0.019285,
+    "return": -0.415435,
     "price_check": true
    },
    {
@@ -2395,8 +2407,8 @@
     "value_score": null,
     "p_s": 5.82426,
     "start_price": 0.083786,
-    "end_price": 0.06747,
-    "return": -0.194739,
+    "end_price": 0.06965,
+    "return": -0.168717,
     "price_check": true
    },
    {
@@ -2409,8 +2421,8 @@
     "value_score": null,
     "p_s": 6.712827,
     "start_price": 0.008045,
-    "end_price": 0.004154,
-    "return": -0.483642,
+    "end_price": 0.003979,
+    "return": -0.50536,
     "price_check": true
    },
    {
@@ -2423,8 +2435,8 @@
     "value_score": null,
     "p_s": 8.438307,
     "start_price": 0.040103,
-    "end_price": 0.03404,
-    "return": -0.151197,
+    "end_price": 0.034407,
+    "return": -0.142055,
     "price_check": true
    },
    {
@@ -2437,8 +2449,8 @@
     "value_score": null,
     "p_s": 11.089221,
     "start_price": 0.002484,
-    "end_price": 0.002278,
-    "return": -0.082934,
+    "end_price": 0.002304,
+    "return": -0.072423,
     "price_check": true
    },
    {
@@ -2451,8 +2463,8 @@
     "value_score": null,
     "p_s": 11.712753,
     "start_price": 0.115727,
-    "end_price": 0.111211,
-    "return": -0.03902,
+    "end_price": 0.110505,
+    "return": -0.045122,
     "price_check": true
    },
    {
@@ -2465,8 +2477,8 @@
     "value_score": null,
     "p_s": 12.319267,
     "start_price": 0.001505,
-    "end_price": 0.002713,
-    "return": 0.803423,
+    "end_price": 0.001532,
+    "return": 0.018528,
     "price_check": true
    },
    {
@@ -2479,8 +2491,8 @@
     "value_score": null,
     "p_s": 12.664183,
     "start_price": 0.034289,
-    "end_price": 0.024294,
-    "return": -0.291499,
+    "end_price": 0.024959,
+    "return": -0.272104,
     "price_check": true
    },
    {
@@ -2493,8 +2505,8 @@
     "value_score": null,
     "p_s": 15.643589,
     "start_price": 0.020162,
-    "end_price": 0.014875,
-    "return": -0.262245,
+    "end_price": 0.014444,
+    "return": -0.283642,
     "price_check": true
    },
    {
@@ -2507,8 +2519,8 @@
     "value_score": null,
     "p_s": 16.734488,
     "start_price": 0.003915,
-    "end_price": 0.003077,
-    "return": -0.214022,
+    "end_price": 0.003123,
+    "return": -0.202455,
     "price_check": true
    },
    {
@@ -2521,8 +2533,8 @@
     "value_score": null,
     "p_s": 21.956502,
     "start_price": 0.01131,
-    "end_price": 0.007276,
-    "return": -0.356706,
+    "end_price": 0.0073,
+    "return": -0.354545,
     "price_check": true
    },
    {
@@ -2535,8 +2547,8 @@
     "value_score": null,
     "p_s": null,
     "start_price": 0.198318,
-    "end_price": 0.199077,
-    "return": 0.003829,
+    "end_price": null,
+    "return": null,
     "price_check": true
    },
    {
@@ -2549,8 +2561,8 @@
     "value_score": null,
     "p_s": null,
     "start_price": 0.250921,
-    "end_price": 0.191231,
-    "return": -0.237887,
+    "end_price": 0.184856,
+    "return": -0.263293,
     "price_check": true
    },
    {
@@ -2563,8 +2575,8 @@
     "value_score": null,
     "p_s": null,
     "start_price": 0.000114,
-    "end_price": 1.8e-05,
-    "return": -0.842086,
+    "end_price": 1e-06,
+    "return": -0.991228,
     "price_check": true
    },
    {
@@ -2585,93 +2597,95 @@
  },
  {
   "scored_at": "2026-11-16T22:54:50Z",
-  "as_of": "2026-12-06T21:21:40Z",
-  "days": 19.9,
+  "as_of": "2026-12-08T03:01:28Z",
+  "days": 21.2,
   "tokens": 153,
-  "priced": 152,
+  "priced": 150,
   "unpriced": [
+   "ORY",
+   "XAI",
    "paycash"
   ],
   "price_mismatch": [],
   "benchmarks": {
-   "BTC": -0.2862704787078385,
-   "ETH": -0.20944601248136463,
-   "All tokens (equal weight)": -0.20552221564344716,
-   "Rated tokens (equal weight)": -0.20057309285898536
+   "BTC": -0.2837274285380248,
+   "ETH": -0.21791310649708562,
+   "All tokens (equal weight)": -0.2218908731736651,
+   "Rated tokens (equal weight)": -0.20735664544814952
   },
-  "rank_correlation": 0.15106021746198028,
+  "rank_correlation": 0.14478922082144277,
   "labels": [
    {
     "group": "Value candidate",
     "tokens": 20,
     "priced": 20,
-    "avg_return": -0.189645,
-    "median_return": -0.153292,
-    "vs_basket": 0.015877,
+    "avg_return": -0.196517,
+    "median_return": -0.164201,
+    "vs_basket": 0.025373,
     "pct_up": 0.1,
     "beat_basket": 0.7,
-    "best": "LISTA +15%",
+    "best": "LISTA +16%",
     "worst": "FLIP -62%"
    },
    {
     "group": "Value trap risk",
     "tokens": 4,
     "priced": 4,
-    "avg_return": -0.267135,
-    "median_return": -0.222221,
-    "vs_basket": -0.061613,
+    "avg_return": -0.243303,
+    "median_return": -0.222664,
+    "vs_basket": -0.021413,
     "pct_up": 0.5,
     "beat_basket": 0.5,
-    "best": "APEX +2%",
-    "worst": "ANSEM -65%"
+    "best": "APEX +3%",
+    "worst": "ANSEM -56%"
    },
    {
     "group": "Good, priced in",
     "tokens": 16,
     "priced": 16,
-    "avg_return": -0.098926,
-    "median_return": -0.147054,
-    "vs_basket": 0.106596,
+    "avg_return": -0.125106,
+    "median_return": -0.183058,
+    "vs_basket": 0.096785,
     "pct_up": 0.1875,
-    "beat_basket": 0.6875,
-    "best": "O +54%",
-    "worst": "STG -52%"
+    "beat_basket": 0.8125,
+    "best": "O +59%",
+    "worst": "STG -54%"
    },
    {
     "group": "Mixed",
     "tokens": 26,
     "priced": 26,
-    "avg_return": -0.254714,
-    "median_return": -0.226957,
-    "vs_basket": -0.049192,
+    "avg_return": -0.260953,
+    "median_return": -0.23384,
+    "vs_basket": -0.039062,
     "pct_up": 0.038462,
     "beat_basket": 0.461538,
-    "best": "DBR +4%",
+    "best": "DBR +3%",
     "worst": "WLFI -84%"
    },
    {
     "group": "Avoid",
     "tokens": 28,
     "priced": 28,
-    "avg_return": -0.20668,
-    "median_return": -0.208343,
-    "vs_basket": -0.001158,
+    "avg_return": -0.207197,
+    "median_return": -0.21489,
+    "vs_basket": 0.014694,
     "pct_up": 0.071429,
-    "beat_basket": 0.464286,
-    "best": "YB +31%",
-    "worst": "ZRO -51%"
+    "beat_basket": 0.5,
+    "best": "YB +41%",
+    "worst": "ZRO -55%"
    },
    {
     "group": "Unrated",
     "tokens": 59,
-    "priced": 58,
-    "avg_return": -0.213543,
-    "median_return": -0.218955,
-    "vs_basket": -0.008021,
-    "pct_up": 0.068966,
-    "beat_basket": 0.448276,
-    "best": "WELL +93%",
-    "worst": "ODOS -83%"
+    "priced": 56,
+    "avg_return": -0.246288,
+    "median_return": -0.225856,
+    "vs_basket": -0.024397,
+    "pct_up": 0.053571,
+    "beat_basket": 0.464286,
+    "best": "STONK +24%",
+    "worst": "ODOS -99%"
    }
   ],
   "buckets": [
@@ -2679,61 +2693,61 @@
     "group": "Top 20%",
     "tokens": 19,
     "priced": 19,
-    "avg_return": -0.197604,
-    "median_return": -0.15261,
-    "vs_basket": 0.007918,
+    "avg_return": -0.212525,
+    "median_return": -0.172879,
+    "vs_basket": 0.009366,
     "pct_up": 0.052632,
     "beat_basket": 0.684211,
-    "best": "SSV +6%",
+    "best": "SSV +5%",
     "worst": "FLIP -62%"
    },
    {
     "group": "20-40%",
     "tokens": 19,
     "priced": 19,
-    "avg_return": -0.146975,
-    "median_return": -0.133874,
-    "vs_basket": 0.058548,
+    "avg_return": -0.148342,
+    "median_return": -0.16775,
+    "vs_basket": 0.073549,
     "pct_up": 0.210526,
-    "beat_basket": 0.631579,
-    "best": "O +54%",
-    "worst": "ANSEM -65%"
+    "beat_basket": 0.684211,
+    "best": "O +59%",
+    "worst": "ANSEM -56%"
    },
    {
     "group": "40-60%",
     "tokens": 18,
     "priced": 18,
-    "avg_return": -0.201961,
-    "median_return": -0.188784,
-    "vs_basket": 0.003561,
+    "avg_return": -0.209164,
+    "median_return": -0.216301,
+    "vs_basket": 0.012727,
     "pct_up": 0.111111,
     "beat_basket": 0.555556,
-    "best": "DRV +25%",
+    "best": "DRV +14%",
     "worst": "RAIL -45%"
    },
    {
     "group": "60-80%",
     "tokens": 19,
     "priced": 19,
-    "avg_return": -0.26353,
-    "median_return": -0.21058,
-    "vs_basket": -0.058008,
+    "avg_return": -0.269638,
+    "median_return": -0.214713,
+    "vs_basket": -0.047747,
     "pct_up": 0.052632,
-    "beat_basket": 0.421053,
-    "best": "APEX +2%",
+    "beat_basket": 0.526316,
+    "best": "APEX +3%",
     "worst": "WLFI -84%"
    },
    {
     "group": "Bottom 20%",
     "tokens": 19,
     "priced": 19,
-    "avg_return": -0.192869,
-    "median_return": -0.207436,
-    "vs_basket": 0.012654,
+    "avg_return": -0.19721,
+    "median_return": -0.227185,
+    "vs_basket": 0.02468,
     "pct_up": 0.105263,
     "beat_basket": 0.473684,
-    "best": "YB +31%",
-    "worst": "ZRO -51%"
+    "best": "YB +41%",
+    "worst": "ZRO -55%"
    }
   ],
   "tokens_detail": [
@@ -2747,8 +2761,8 @@
     "value_score": 87.072655,
     "p_s": 2.159795,
     "start_price": 7.46535,
-    "end_price": 6.933408,
-    "return": -0.071255,
+    "end_price": 6.863622,
+    "return": -0.080603,
     "price_check": true
    },
    {
@@ -2762,7 +2776,7 @@
     "p_s": 6.32561,
     "start_price": 2e-06,
     "end_price": 2e-06,
-    "return": -0.201753,
+    "return": -0.172879,
     "price_check": true
    },
    {
@@ -2775,8 +2789,8 @@
     "value_score": 77.906573,
     "p_s": 1.998134,
     "start_price": 0.00286,
-    "end_price": 0.002376,
-    "return": -0.169403,
+    "end_price": 0.002328,
+    "return": -0.186075,
     "price_check": true
    },
    {
@@ -2789,8 +2803,8 @@
     "value_score": 76.059756,
     "p_s": 2.305948,
     "start_price": 0.019694,
-    "end_price": 0.017358,
-    "return": -0.118652,
+    "end_price": 0.016825,
+    "return": -0.145723,
     "price_check": true
    },
    {
@@ -2803,8 +2817,8 @@
     "value_score": 73.379075,
     "p_s": 7.794729,
     "start_price": 1.620257,
-    "end_price": 1.370779,
-    "return": -0.153974,
+    "end_price": 1.320576,
+    "return": -0.184959,
     "price_check": true
    },
    {
@@ -2817,8 +2831,8 @@
     "value_score": 72.787305,
     "p_s": 23.118911,
     "start_price": 5.142392,
-    "end_price": 4.0395,
-    "return": -0.214471,
+    "end_price": 3.907969,
+    "return": -0.240048,
     "price_check": true
    },
    {
@@ -2831,8 +2845,8 @@
     "value_score": 72.136566,
     "p_s": 1.066172,
     "start_price": 84.121356,
-    "end_price": 78.387342,
-    "return": -0.068164,
+    "end_price": 68.739933,
+    "return": -0.182848,
     "price_check": true
    },
    {
@@ -2845,8 +2859,8 @@
     "value_score": 70.841515,
     "p_s": 5.745489,
     "start_price": 1.184347,
-    "end_price": 1.105016,
-    "return": -0.066983,
+    "end_price": 1.051185,
+    "return": -0.112435,
     "price_check": true
    },
    {
@@ -2859,8 +2873,8 @@
     "value_score": 70.828286,
     "p_s": 7.948967,
     "start_price": 1.397406,
-    "end_price": 1.238896,
-    "return": -0.113431,
+    "end_price": 1.189078,
+    "return": -0.149082,
     "price_check": true
    },
    {
@@ -2873,8 +2887,8 @@
     "value_score": 70.367631,
     "p_s": 5.879581,
     "start_price": 0.358531,
-    "end_price": 0.231794,
-    "return": -0.35349,
+    "end_price": 0.234318,
+    "return": -0.346448,
     "price_check": true
    },
    {
@@ -2887,8 +2901,8 @@
     "value_score": 69.985922,
     "p_s": 8.211606,
     "start_price": 0.470253,
-    "end_price": 0.18042,
-    "return": -0.616333,
+    "end_price": 0.179789,
+    "return": -0.617675,
     "price_check": true
    },
    {
@@ -2901,8 +2915,8 @@
     "value_score": 69.579243,
     "p_s": 17.965822,
     "start_price": 0.519079,
-    "end_price": 0.446046,
-    "return": -0.140696,
+    "end_price": 0.441758,
+    "return": -0.148957,
     "price_check": true
    },
    {
@@ -2915,8 +2929,8 @@
     "value_score": 69.117366,
     "p_s": 7.99841,
     "start_price": 1.875829,
-    "end_price": 1.992225,
-    "return": 0.062051,
+    "end_price": 1.977466,
+    "return": 0.054183,
     "price_check": true
    },
    {
@@ -2929,8 +2943,8 @@
     "value_score": 68.665795,
     "p_s": 184.887964,
     "start_price": 3.168421,
-    "end_price": 2.948374,
-    "return": -0.06945,
+    "end_price": 2.8997,
+    "return": -0.084812,
     "price_check": true
    },
    {
@@ -2943,8 +2957,8 @@
     "value_score": 66.843257,
     "p_s": 6.897372,
     "start_price": 2.346118,
-    "end_price": 1.988076,
-    "return": -0.15261,
+    "end_price": 2.024493,
+    "return": -0.137088,
     "price_check": true
    },
    {
@@ -2957,8 +2971,8 @@
     "value_score": 66.431956,
     "p_s": 7.279372,
     "start_price": 0.050985,
-    "end_price": 0.044948,
-    "return": -0.118391,
+    "end_price": 0.045043,
+    "return": -0.116546,
     "price_check": true
    },
    {
@@ -2971,8 +2985,8 @@
     "value_score": 66.035637,
     "p_s": 7.738945,
     "start_price": 0.108104,
-    "end_price": 0.063,
-    "return": -0.41723,
+    "end_price": 0.069675,
+    "return": -0.355484,
     "price_check": true
    },
    {
@@ -2985,8 +2999,8 @@
     "value_score": 65.631455,
     "p_s": 2.84191,
     "start_price": 0.125717,
-    "end_price": 0.060427,
-    "return": -0.51934,
+    "end_price": 0.057742,
+    "return": -0.540699,
     "price_check": true
    },
    {
@@ -2999,8 +3013,8 @@
     "value_score": 65.083567,
     "p_s": 7.542239,
     "start_price": 0.437979,
-    "end_price": 0.328087,
-    "return": -0.250906,
+    "end_price": 0.311059,
+    "return": -0.289785,
     "price_check": true
    },
    {
@@ -3013,8 +3027,8 @@
     "value_score": 63.613041,
     "p_s": 5.270801,
     "start_price": 0.013868,
-    "end_price": 0.01159,
-    "return": -0.164265,
+    "end_price": 0.011711,
+    "return": -0.155522,
     "price_check": true
    },
    {
@@ -3027,8 +3041,8 @@
     "value_score": 63.389169,
     "p_s": 1.898503,
     "start_price": 0.000226,
-    "end_price": 0.000187,
-    "return": -0.171687,
+    "end_price": 0.000179,
+    "return": -0.208731,
     "price_check": true
    },
    {
@@ -3041,8 +3055,8 @@
     "value_score": 63.117855,
     "p_s": 153.960349,
     "start_price": 1.377173,
-    "end_price": 1.071745,
-    "return": -0.221779,
+    "end_price": 1.080712,
+    "return": -0.215268,
     "price_check": true
    },
    {
@@ -3055,8 +3069,8 @@
     "value_score": 62.623146,
     "p_s": 3.677614,
     "start_price": 0.073158,
-    "end_price": 0.064266,
-    "return": -0.121548,
+    "end_price": 0.063507,
+    "return": -0.131927,
     "price_check": true
    },
    {
@@ -3069,8 +3083,8 @@
     "value_score": 62.337169,
     "p_s": 85.547776,
     "start_price": 20.400116,
-    "end_price": 23.521048,
-    "return": 0.152986,
+    "end_price": 23.434824,
+    "return": 0.148759,
     "price_check": true
    },
    {
@@ -3083,8 +3097,8 @@
     "value_score": 62.063411,
     "p_s": 5.628633,
     "start_price": 4.456401,
-    "end_price": 2.529986,
-    "return": -0.43228,
+    "end_price": 2.731058,
+    "return": -0.387161,
     "price_check": true
    },
    {
@@ -3097,8 +3111,8 @@
     "value_score": 61.586234,
     "p_s": 18.190828,
     "start_price": 69.780107,
-    "end_price": 62.710569,
-    "return": -0.101312,
+    "end_price": 58.074481,
+    "return": -0.16775,
     "price_check": true
    },
    {
@@ -3111,8 +3125,8 @@
     "value_score": 60.987027,
     "p_s": 2.868087,
     "start_price": 0.268781,
-    "end_price": 0.154063,
-    "return": -0.426808,
+    "end_price": 0.164472,
+    "return": -0.388079,
     "price_check": true
    },
    {
@@ -3125,8 +3139,8 @@
     "value_score": 60.937991,
     "p_s": 12.214646,
     "start_price": 1.421234,
-    "end_price": 0.83126,
-    "return": -0.415114,
+    "end_price": 0.861616,
+    "return": -0.393755,
     "price_check": true
    },
    {
@@ -3139,8 +3153,8 @@
     "value_score": 60.579126,
     "p_s": 4.97471,
     "start_price": 0.068469,
-    "end_price": 0.07846,
-    "return": 0.145921,
+    "end_price": 0.079632,
+    "return": 0.163032,
     "price_check": true
    },
    {
@@ -3153,8 +3167,8 @@
     "value_score": 60.060989,
     "p_s": 6.515326,
     "start_price": 0.276827,
-    "end_price": 0.199922,
-    "return": -0.277808,
+    "end_price": 0.196548,
+    "return": -0.289998,
     "price_check": true
    },
    {
@@ -3167,8 +3181,8 @@
     "value_score": 59.033905,
     "p_s": 8.335309,
     "start_price": 0.24284,
-    "end_price": 0.212111,
-    "return": -0.12654,
+    "end_price": 0.199745,
+    "return": -0.177462,
     "price_check": true
    },
    {
@@ -3181,8 +3195,8 @@
     "value_score": 58.000818,
     "p_s": 13.559326,
     "start_price": 0.201108,
-    "end_price": 0.180639,
-    "return": -0.101781,
+    "end_price": 0.176213,
+    "return": -0.123788,
     "price_check": true
    },
    {
@@ -3195,8 +3209,8 @@
     "value_score": 57.559607,
     "p_s": 5.192028,
     "start_price": 0.550306,
-    "end_price": 0.8472,
-    "return": 0.539507,
+    "end_price": 0.876441,
+    "return": 0.592642,
     "price_check": true
    },
    {
@@ -3209,8 +3223,8 @@
     "value_score": 57.39327,
     "p_s": 11.927896,
     "start_price": 2.874854,
-    "end_price": 2.137149,
-    "return": -0.256606,
+    "end_price": 1.848304,
+    "return": -0.357079,
     "price_check": true
    },
    {
@@ -3223,8 +3237,8 @@
     "value_score": 56.418887,
     "p_s": 3.977491,
     "start_price": 0.047164,
-    "end_price": 0.016583,
-    "return": -0.648392,
+    "end_price": 0.020914,
+    "return": -0.556569,
     "price_check": true
    },
    {
@@ -3237,8 +3251,8 @@
     "value_score": 55.774629,
     "p_s": 15.397693,
     "start_price": 0.173291,
-    "end_price": 0.160391,
-    "return": -0.074445,
+    "end_price": 0.161755,
+    "return": -0.066569,
     "price_check": true
    },
    {
@@ -3251,8 +3265,8 @@
     "value_score": 55.657168,
     "p_s": 129.306592,
     "start_price": 0.014777,
-    "end_price": 0.012799,
-    "return": -0.133874,
+    "end_price": 0.012819,
+    "return": -0.132524,
     "price_check": true
    },
    {
@@ -3265,8 +3279,8 @@
     "value_score": 53.895778,
     "p_s": 12.428079,
     "start_price": 0.012689,
-    "end_price": 0.013238,
-    "return": 0.043307,
+    "end_price": 0.01306,
+    "return": 0.029252,
     "price_check": true
    },
    {
@@ -3279,8 +3293,8 @@
     "value_score": 53.65007,
     "p_s": 21.547496,
     "start_price": 0.206908,
-    "end_price": 0.128984,
-    "return": -0.376615,
+    "end_price": 0.1292,
+    "return": -0.37557,
     "price_check": true
    },
    {
@@ -3293,8 +3307,8 @@
     "value_score": 53.254388,
     "p_s": 22.087652,
     "start_price": 1.64118,
-    "end_price": 0.903932,
-    "return": -0.449218,
+    "end_price": 0.89509,
+    "return": -0.454606,
     "price_check": true
    },
    {
@@ -3307,8 +3321,8 @@
     "value_score": 52.053742,
     "p_s": 122.84164,
     "start_price": 9.158905,
-    "end_price": 7.576251,
-    "return": -0.1728,
+    "end_price": 7.3978,
+    "return": -0.192283,
     "price_check": true
    },
    {
@@ -3321,8 +3335,8 @@
     "value_score": 51.328573,
     "p_s": 41.864237,
     "start_price": 17.859091,
-    "end_price": 11.26498,
-    "return": -0.36923,
+    "end_price": 11.371181,
+    "return": -0.363283,
     "price_check": true
    },
    {
@@ -3335,8 +3349,8 @@
     "value_score": 51.127385,
     "p_s": 57.976863,
     "start_price": 0.130524,
-    "end_price": 0.1105,
-    "return": -0.153411,
+    "end_price": 0.1059,
+    "return": -0.188653,
     "price_check": true
    },
    {
@@ -3349,8 +3363,8 @@
     "value_score": 51.127067,
     "p_s": 4.336803,
     "start_price": 0.009846,
-    "end_price": 0.009846,
-    "return": 2.22045e-16,
+    "end_price": 0.009895,
+    "return": 0.00494,
     "price_check": true
    },
    {
@@ -3363,8 +3377,8 @@
     "value_score": 51.012899,
     "p_s": 2.691,
     "start_price": 0.096214,
-    "end_price": 0.07896,
-    "return": -0.179335,
+    "end_price": 0.079139,
+    "return": -0.177475,
     "price_check": true
    },
    {
@@ -3377,8 +3391,8 @@
     "value_score": 50.793436,
     "p_s": 3.721274,
     "start_price": 0.287372,
-    "end_price": 0.270359,
-    "return": -0.059201,
+    "end_price": 0.285989,
+    "return": -0.004812,
     "price_check": true
    },
    {
@@ -3391,8 +3405,8 @@
     "value_score": 50.6934,
     "p_s": 2.965063,
     "start_price": 0.019643,
-    "end_price": 0.014122,
-    "return": -0.281047,
+    "end_price": 0.014108,
+    "return": -0.281767,
     "price_check": true
    },
    {
@@ -3405,8 +3419,8 @@
     "value_score": 50.644046,
     "p_s": 20.383782,
     "start_price": 0.080299,
-    "end_price": 0.053976,
-    "return": -0.327818,
+    "end_price": 0.052882,
+    "return": -0.341441,
     "price_check": true
    },
    {
@@ -3419,8 +3433,8 @@
     "value_score": 50.425486,
     "p_s": 1.786687,
     "start_price": 0.004496,
-    "end_price": 0.003402,
-    "return": -0.243333,
+    "end_price": 0.003394,
+    "return": -0.245024,
     "price_check": true
    },
    {
@@ -3433,8 +3447,8 @@
     "value_score": 50.045476,
     "p_s": 10.131791,
     "start_price": 0.466484,
-    "end_price": 0.378763,
-    "return": -0.188049,
+    "end_price": 0.362619,
+    "return": -0.222656,
     "price_check": true
    },
    {
@@ -3447,8 +3461,8 @@
     "value_score": 49.305219,
     "p_s": 3.139595,
     "start_price": 0.092118,
-    "end_price": 0.082437,
-    "return": -0.105098,
+    "end_price": 0.084103,
+    "return": -0.087012,
     "price_check": true
    },
    {
@@ -3461,8 +3475,8 @@
     "value_score": 48.862096,
     "p_s": 63.139173,
     "start_price": 0.052413,
-    "end_price": 0.04248,
-    "return": -0.189519,
+    "end_price": 0.040858,
+    "return": -0.220459,
     "price_check": true
    },
    {
@@ -3475,8 +3489,8 @@
     "value_score": 47.832887,
     "p_s": 47.664102,
     "start_price": 0.28728,
-    "end_price": 0.35859,
-    "return": 0.248226,
+    "end_price": 0.326076,
+    "return": 0.135046,
     "price_check": true
    },
    {
@@ -3489,8 +3503,8 @@
     "value_score": 47.583886,
     "p_s": 6.136834,
     "start_price": 0.072081,
-    "end_price": 0.04192,
-    "return": -0.418434,
+    "end_price": 0.044529,
+    "return": -0.382238,
     "price_check": true
    },
    {
@@ -3503,8 +3517,8 @@
     "value_score": 47.581814,
     "p_s": 1.104515,
     "start_price": 7.33,
-    "end_price": 5.69,
-    "return": -0.223738,
+    "end_price": 5.775,
+    "return": -0.212142,
     "price_check": true
    },
    {
@@ -3517,8 +3531,8 @@
     "value_score": 47.527254,
     "p_s": 5.282078,
     "start_price": 0.163281,
-    "end_price": 0.139332,
-    "return": -0.146675,
+    "end_price": 0.137889,
+    "return": -0.155513,
     "price_check": true
    },
    {
@@ -3531,8 +3545,8 @@
     "value_score": 47.44443,
     "p_s": 7.617967,
     "start_price": 0.074364,
-    "end_price": 0.04927,
-    "return": -0.337446,
+    "end_price": 0.049661,
+    "return": -0.332182,
     "price_check": true
    },
    {
@@ -3545,8 +3559,8 @@
     "value_score": 46.981332,
     "p_s": 7.53898,
     "start_price": 0.001572,
-    "end_price": 0.001397,
-    "return": -0.110799,
+    "end_price": 0.001452,
+    "return": -0.076285,
     "price_check": true
    },
    {
@@ -3559,8 +3573,8 @@
     "value_score": 46.351258,
     "p_s": 10.645509,
     "start_price": 0.045691,
-    "end_price": 0.007342,
-    "return": -0.839316,
+    "end_price": 0.007434,
+    "return": -0.837292,
     "price_check": true
    },
    {
@@ -3573,8 +3587,8 @@
     "value_score": 46.215787,
     "p_s": 18.147927,
     "start_price": 0.224945,
-    "end_price": 0.208883,
-    "return": -0.071405,
+    "end_price": 0.192123,
+    "return": -0.145909,
     "price_check": true
    },
    {
@@ -3587,8 +3601,8 @@
     "value_score": 44.858473,
     "p_s": 9.020963,
     "start_price": 0.136001,
-    "end_price": 0.139305,
-    "return": 0.024294,
+    "end_price": 0.139902,
+    "return": 0.028683,
     "price_check": true
    },
    {
@@ -3601,8 +3615,8 @@
     "value_score": 44.641666,
     "p_s": 3.267949,
     "start_price": 0.280402,
-    "end_price": 0.155779,
-    "return": -0.444443,
+    "end_price": 0.154146,
+    "return": -0.450268,
     "price_check": true
    },
    {
@@ -3615,8 +3629,8 @@
     "value_score": 44.597465,
     "p_s": 12.124526,
     "start_price": 0.154462,
-    "end_price": 0.122141,
-    "return": -0.20925,
+    "end_price": 0.124888,
+    "return": -0.191466,
     "price_check": true
    },
    {
@@ -3629,8 +3643,8 @@
     "value_score": 43.386353,
     "p_s": 17.522062,
     "start_price": 1.769074,
-    "end_price": 1.01005,
-    "return": -0.429051,
+    "end_price": 1.033149,
+    "return": -0.415995,
     "price_check": true
    },
    {
@@ -3643,8 +3657,8 @@
     "value_score": 43.276064,
     "p_s": 26.581075,
     "start_price": 108.071746,
-    "end_price": 85.314003,
-    "return": -0.21058,
+    "end_price": 85.424376,
+    "return": -0.209559,
     "price_check": true
    },
    {
@@ -3658,7 +3672,7 @@
     "p_s": 174.754003,
     "start_price": 3e-06,
     "end_price": 3e-06,
-    "return": -0.128817,
+    "return": -0.154477,
     "price_check": true
    },
    {
@@ -3671,8 +3685,8 @@
     "value_score": 43.147605,
     "p_s": 93.857698,
     "start_price": 50.155895,
-    "end_price": 44.45575,
-    "return": -0.113649,
+    "end_price": 43.316476,
+    "return": -0.136363,
     "price_check": true
    },
    {
@@ -3685,8 +3699,8 @@
     "value_score": 42.761858,
     "p_s": 12.537055,
     "start_price": 0.063943,
-    "end_price": 0.041463,
-    "return": -0.351559,
+    "end_price": 0.040095,
+    "return": -0.37296,
     "price_check": true
    },
    {
@@ -3699,8 +3713,8 @@
     "value_score": 42.609864,
     "p_s": 7.406869,
     "start_price": 0.004107,
-    "end_price": 0.002798,
-    "return": -0.318758,
+    "end_price": 0.002891,
+    "return": -0.29596,
     "price_check": true
    },
    {
@@ -3713,8 +3727,8 @@
     "value_score": 41.550533,
     "p_s": 10.253878,
     "start_price": 0.016193,
-    "end_price": 0.013074,
-    "return": -0.192629,
+    "end_price": 0.013025,
+    "return": -0.195652,
     "price_check": true
    },
    {
@@ -3727,8 +3741,8 @@
     "value_score": 41.181627,
     "p_s": 5.878321,
     "start_price": 0.032662,
-    "end_price": 0.028353,
-    "return": -0.131947,
+    "end_price": 0.025649,
+    "return": -0.214713,
     "price_check": true
    },
    {
@@ -3741,8 +3755,8 @@
     "value_score": 40.468783,
     "p_s": 20.063377,
     "start_price": 0.264764,
-    "end_price": 0.163554,
-    "return": -0.382264,
+    "end_price": 0.159376,
+    "return": -0.398044,
     "price_check": true
    },
    {
@@ -3755,8 +3769,8 @@
     "value_score": 39.849547,
     "p_s": 37.935144,
     "start_price": 1.441666,
-    "end_price": 0.98876,
-    "return": -0.314155,
+    "end_price": 0.938786,
+    "return": -0.348819,
     "price_check": true
    },
    {
@@ -3769,8 +3783,8 @@
     "value_score": 38.09942,
     "p_s": 9.515902,
     "start_price": 0.066639,
-    "end_price": 0.047209,
-    "return": -0.29156,
+    "end_price": 0.050191,
+    "return": -0.246818,
     "price_check": true
    },
    {
@@ -3783,8 +3797,8 @@
     "value_score": 38.001296,
     "p_s": 3.883206,
     "start_price": 0.002112,
-    "end_price": 0.001787,
-    "return": -0.153737,
+    "end_price": 0.00184,
+    "return": -0.129039,
     "price_check": true
    },
    {
@@ -3797,8 +3811,8 @@
     "value_score": 37.226401,
     "p_s": 29.735088,
     "start_price": 0.099608,
-    "end_price": 0.099772,
-    "return": 0.001653,
+    "end_price": 0.100083,
+    "return": 0.004767,
     "price_check": true
    },
    {
@@ -3811,8 +3825,8 @@
     "value_score": 36.601269,
     "p_s": 991.996383,
     "start_price": 0.720983,
-    "end_price": 0.591273,
-    "return": -0.179906,
+    "end_price": 0.590742,
+    "return": -0.180643,
     "price_check": true
    },
    {
@@ -3825,8 +3839,8 @@
     "value_score": 34.632369,
     "p_s": 42.465303,
     "start_price": 3.085178,
-    "end_price": 1.884215,
-    "return": -0.389269,
+    "end_price": 1.880363,
+    "return": -0.390517,
     "price_check": true
    },
    {
@@ -3839,8 +3853,8 @@
     "value_score": 33.255451,
     "p_s": 16.552595,
     "start_price": 0.043072,
-    "end_price": 0.05656,
-    "return": 0.313152,
+    "end_price": 0.060881,
+    "return": 0.413492,
     "price_check": true
    },
    {
@@ -3853,8 +3867,8 @@
     "value_score": 31.343077,
     "p_s": 128.50268,
     "start_price": 15.640705,
-    "end_price": 14.157234,
-    "return": -0.094847,
+    "end_price": 14.166651,
+    "return": -0.094245,
     "price_check": true
    },
    {
@@ -3867,8 +3881,8 @@
     "value_score": 29.4842,
     "p_s": 85.217572,
     "start_price": 0.678488,
-    "end_price": 0.517039,
-    "return": -0.237954,
+    "end_price": 0.518598,
+    "return": -0.235657,
     "price_check": true
    },
    {
@@ -3881,8 +3895,8 @@
     "value_score": 28.837923,
     "p_s": 21.551159,
     "start_price": 0.027486,
-    "end_price": 0.019256,
-    "return": -0.299397,
+    "end_price": 0.018875,
+    "return": -0.313262,
     "price_check": true
    },
    {
@@ -3895,8 +3909,8 @@
     "value_score": 27.400761,
     "p_s": 15.387038,
     "start_price": 0.027706,
-    "end_price": 0.019742,
-    "return": -0.287435,
+    "end_price": 0.020774,
+    "return": -0.250205,
     "price_check": true
    },
    {
@@ -3909,8 +3923,8 @@
     "value_score": 26.564346,
     "p_s": 51.447749,
     "start_price": 3.927501,
-    "end_price": 2.868632,
-    "return": -0.269604,
+    "end_price": 2.806412,
+    "return": -0.285446,
     "price_check": true
    },
    {
@@ -3923,8 +3937,8 @@
     "value_score": 26.466594,
     "p_s": 8.641275,
     "start_price": 0.038269,
-    "end_price": 0.035304,
-    "return": -0.077495,
+    "end_price": 0.03551,
+    "return": -0.072108,
     "price_check": true
    },
    {
@@ -3937,8 +3951,8 @@
     "value_score": 24.502848,
     "p_s": 107.918813,
     "start_price": 0.826132,
-    "end_price": 0.800287,
-    "return": -0.031284,
+    "end_price": 0.7325,
+    "return": -0.113338,
     "price_check": true
    },
    {
@@ -3951,8 +3965,8 @@
     "value_score": 24.187067,
     "p_s": 183.437601,
     "start_price": 0.444404,
-    "end_price": 0.2694,
-    "return": -0.393795,
+    "end_price": 0.264095,
+    "return": -0.405732,
     "price_check": true
    },
    {
@@ -3965,8 +3979,8 @@
     "value_score": 23.177568,
     "p_s": 39.51847,
     "start_price": 0.412473,
-    "end_price": 0.319344,
-    "return": -0.225782,
+    "end_price": 0.318765,
+    "return": -0.227185,
     "price_check": true
    },
    {
@@ -3979,8 +3993,8 @@
     "value_score": 21.653332,
     "p_s": 101.940637,
     "start_price": 0.079671,
-    "end_price": 0.066151,
-    "return": -0.169698,
+    "end_price": 0.06353,
+    "return": -0.202594,
     "price_check": true
    },
    {
@@ -3993,8 +4007,8 @@
     "value_score": 21.324961,
     "p_s": 70.332083,
     "start_price": 11.710117,
-    "end_price": 9.258685,
-    "return": -0.209343,
+    "end_price": 8.876982,
+    "return": -0.241939,
     "price_check": true
    },
    {
@@ -4007,8 +4021,8 @@
     "value_score": 16.992647,
     "p_s": 87.523951,
     "start_price": 0.002799,
-    "end_price": 0.002259,
-    "return": -0.192884,
+    "end_price": 0.002298,
+    "return": -0.178999,
     "price_check": true
    },
    {
@@ -4021,8 +4035,8 @@
     "value_score": 14.926367,
     "p_s": 3186.303487,
     "start_price": 0.11535,
-    "end_price": 0.092404,
-    "return": -0.198926,
+    "end_price": 0.088981,
+    "return": -0.228599,
     "price_check": true
    },
    {
@@ -4035,8 +4049,8 @@
     "value_score": 11.866951,
     "p_s": 334.947166,
     "start_price": 0.01615,
-    "end_price": 0.0128,
-    "return": -0.207436,
+    "end_price": 0.01301,
+    "return": -0.194414,
     "price_check": true
    },
    {
@@ -4049,8 +4063,8 @@
     "value_score": 10.246876,
     "p_s": 750.448937,
     "start_price": 1.453305,
-    "end_price": 0.705936,
-    "return": -0.514255,
+    "end_price": 0.653443,
+    "return": -0.550374,
     "price_check": true
    },
    {
@@ -4063,8 +4077,8 @@
     "value_score": null,
     "p_s": 0.034294,
     "start_price": 0.455566,
-    "end_price": 0.256451,
-    "return": -0.43707,
+    "end_price": 0.207687,
+    "return": -0.544112,
     "price_check": true
    },
    {
@@ -4077,8 +4091,8 @@
     "value_score": null,
     "p_s": 0.041273,
     "start_price": 0.151429,
-    "end_price": 0.106383,
-    "return": -0.297477,
+    "end_price": 0.100955,
+    "return": -0.333319,
     "price_check": true
    },
    {
@@ -4091,8 +4105,8 @@
     "value_score": null,
     "p_s": 0.086474,
     "start_price": 0.000472,
-    "end_price": 0.000422,
-    "return": -0.106337,
+    "end_price": 0.000391,
+    "return": -0.171616,
     "price_check": true
    },
    {
@@ -4105,8 +4119,8 @@
     "value_score": null,
     "p_s": 0.089609,
     "start_price": 0.040693,
-    "end_price": 0.027216,
-    "return": -0.331199,
+    "end_price": 0.025606,
+    "return": -0.370762,
     "price_check": true
    },
    {
@@ -4119,8 +4133,8 @@
     "value_score": null,
     "p_s": 0.100043,
     "start_price": 0.000698,
-    "end_price": 0.000417,
-    "return": -0.402788,
+    "end_price": 0.000345,
+    "return": -0.506418,
     "price_check": true
    },
    {
@@ -4133,8 +4147,8 @@
     "value_score": null,
     "p_s": 0.180905,
     "start_price": 0.000704,
-    "end_price": 0.000348,
-    "return": -0.505504,
+    "end_price": 0.00041,
+    "return": -0.418619,
     "price_check": true
    },
    {
@@ -4147,8 +4161,8 @@
     "value_score": null,
     "p_s": 0.18704,
     "start_price": 0.018997,
-    "end_price": 0.008084,
-    "return": -0.574474,
+    "end_price": 0.00809,
+    "return": -0.574157,
     "price_check": true
    },
    {
@@ -4161,8 +4175,8 @@
     "value_score": null,
     "p_s": 0.191678,
     "start_price": 0.012136,
-    "end_price": 0.009695,
-    "return": -0.201132,
+    "end_price": 0.00973,
+    "return": -0.198225,
     "price_check": true
    },
    {
@@ -4175,8 +4189,8 @@
     "value_score": null,
     "p_s": 0.215834,
     "start_price": 0.041643,
-    "end_price": 0.053394,
-    "return": 0.28219,
+    "end_price": 0.051604,
+    "return": 0.239219,
     "price_check": true
    },
    {
@@ -4189,8 +4203,8 @@
     "value_score": null,
     "p_s": 0.232857,
     "start_price": 0.002798,
-    "end_price": 0.00113,
-    "return": -0.596276,
+    "end_price": 0.000975,
+    "return": -0.651593,
     "price_check": true
    },
    {
@@ -4203,8 +4217,8 @@
     "value_score": null,
     "p_s": 0.255506,
     "start_price": 0.107251,
-    "end_price": 0.095906,
-    "return": -0.105788,
+    "end_price": 0.097911,
+    "return": -0.087086,
     "price_check": true
    },
    {
@@ -4217,8 +4231,8 @@
     "value_score": null,
     "p_s": 0.357041,
     "start_price": 0.020489,
-    "end_price": 0.015487,
-    "return": -0.244143,
+    "end_price": 0.01509,
+    "return": -0.263542,
     "price_check": true
    },
    {
@@ -4231,8 +4245,8 @@
     "value_score": null,
     "p_s": 0.384582,
     "start_price": 0.069028,
-    "end_price": 0.055706,
-    "return": -0.192994,
+    "end_price": 0.053419,
+    "return": -0.226119,
     "price_check": true
    },
    {
@@ -4245,8 +4259,8 @@
     "value_score": null,
     "p_s": 0.407461,
     "start_price": 0.244114,
-    "end_price": 0.182543,
-    "return": -0.252221,
+    "end_price": 0.197488,
+    "return": -0.191003,
     "price_check": true
    },
    {
@@ -4259,8 +4273,8 @@
     "value_score": null,
     "p_s": 0.409551,
     "start_price": 0.012195,
-    "end_price": 0.009295,
-    "return": -0.237739,
+    "end_price": 0.008241,
+    "return": -0.324173,
     "price_check": true
    },
    {
@@ -4273,8 +4287,8 @@
     "value_score": null,
     "p_s": 0.473635,
     "start_price": 0.00291,
-    "end_price": 0.001306,
-    "return": -0.551352,
+    "end_price": 0.001294,
+    "return": -0.555304,
     "price_check": true
    },
    {
@@ -4287,8 +4301,8 @@
     "value_score": null,
     "p_s": 0.625605,
     "start_price": 0.008181,
-    "end_price": 0.008861,
-    "return": 0.083135,
+    "end_price": 0.008904,
+    "return": 0.088335,
     "price_check": true
    },
    {
@@ -4301,8 +4315,8 @@
     "value_score": null,
     "p_s": 0.6323,
     "start_price": 0.002056,
-    "end_price": 0.001532,
-    "return": -0.254808,
+    "end_price": 0.001546,
+    "return": -0.247915,
     "price_check": true
    },
    {
@@ -4315,8 +4329,8 @@
     "value_score": null,
     "p_s": 0.644551,
     "start_price": 0.119929,
-    "end_price": 0.093608,
-    "return": -0.219469,
+    "end_price": 0.110782,
+    "return": -0.07627,
     "price_check": true
    },
    {
@@ -4329,8 +4343,8 @@
     "value_score": null,
     "p_s": 0.810078,
     "start_price": 0.003642,
-    "end_price": 0.002251,
-    "return": -0.381893,
+    "end_price": 0.002459,
+    "return": -0.324732,
     "price_check": true
    },
    {
@@ -4343,8 +4357,8 @@
     "value_score": null,
     "p_s": 0.916184,
     "start_price": 0.019587,
-    "end_price": 0.012573,
-    "return": -0.358119,
+    "end_price": 0.011726,
+    "return": -0.401354,
     "price_check": true
    },
    {
@@ -4357,8 +4371,8 @@
     "value_score": null,
     "p_s": 0.949421,
     "start_price": 14.542718,
-    "end_price": 11.869772,
-    "return": -0.1838,
+    "end_price": 11.342642,
+    "return": -0.220047,
     "price_check": true
    },
    {
@@ -4371,8 +4385,8 @@
     "value_score": null,
     "p_s": 0.970157,
     "start_price": 0.013469,
-    "end_price": 0.0094,
-    "return": -0.302105,
+    "end_price": 0.009369,
+    "return": -0.304407,
     "price_check": true
    },
    {
@@ -4385,8 +4399,8 @@
     "value_score": null,
     "p_s": 0.974021,
     "start_price": 0.171577,
-    "end_price": 0.135979,
-    "return": -0.207477,
+    "end_price": 0.126802,
+    "return": -0.260964,
     "price_check": true
    },
    {
@@ -4399,8 +4413,8 @@
     "value_score": null,
     "p_s": 1.168024,
     "start_price": 0.004814,
-    "end_price": 0.003822,
-    "return": -0.206208,
+    "end_price": 0.0036,
+    "return": -0.252198,
     "price_check": true
    },
    {
@@ -4413,8 +4427,8 @@
     "value_score": null,
     "p_s": 1.269417,
     "start_price": 0.003185,
-    "end_price": 0.002912,
-    "return": -0.08576,
+    "end_price": 0.002591,
+    "return": -0.186571,
     "price_check": true
    },
    {
@@ -4427,8 +4441,8 @@
     "value_score": null,
     "p_s": 1.333857,
     "start_price": 0.707968,
-    "end_price": 0.624177,
-    "return": -0.118354,
+    "end_price": 0.614199,
+    "return": -0.132449,
     "price_check": true
    },
    {
@@ -4441,8 +4455,8 @@
     "value_score": null,
     "p_s": 1.377659,
     "start_price": 0.0019,
-    "end_price": 0.001858,
-    "return": -0.02193,
+    "end_price": 0.001852,
+    "return": -0.025043,
     "price_check": true
    },
    {
@@ -4455,8 +4469,8 @@
     "value_score": null,
     "p_s": 1.57088,
     "start_price": 0.011978,
-    "end_price": 0.00907,
-    "return": -0.24279,
+    "end_price": 0.009313,
+    "return": -0.222479,
     "price_check": true
    },
    {
@@ -4469,8 +4483,8 @@
     "value_score": null,
     "p_s": 1.773443,
     "start_price": 0.337679,
-    "end_price": 0.242784,
-    "return": -0.281022,
+    "end_price": 0.252949,
+    "return": -0.25092,
     "price_check": true
    },
    {
@@ -4483,8 +4497,8 @@
     "value_score": null,
     "p_s": 1.796209,
     "start_price": 0.038867,
-    "end_price": 0.034058,
-    "return": -0.123725,
+    "end_price": 0.032965,
+    "return": -0.15186,
     "price_check": true
    },
    {
@@ -4497,8 +4511,8 @@
     "value_score": null,
     "p_s": 1.866345,
     "start_price": 0.006493,
-    "end_price": 0.004694,
-    "return": -0.276957,
+    "end_price": 0.004671,
+    "return": -0.280617,
     "price_check": true
    },
    {
@@ -4511,8 +4525,8 @@
     "value_score": null,
     "p_s": 1.949092,
     "start_price": 8.740245,
-    "end_price": 6.478923,
-    "return": -0.258725,
+    "end_price": 6.456195,
+    "return": -0.261326,
     "price_check": true
    },
    {
@@ -4525,8 +4539,8 @@
     "value_score": null,
     "p_s": 2.024906,
     "start_price": 0.011891,
-    "end_price": 0.010143,
-    "return": -0.147023,
+    "end_price": 0.009904,
+    "return": -0.167118,
     "price_check": true
    },
    {
@@ -4539,8 +4553,8 @@
     "value_score": null,
     "p_s": 2.189145,
     "start_price": 0.007905,
-    "end_price": 0.005577,
-    "return": -0.294468,
+    "end_price": 0.004593,
+    "return": -0.418948,
     "price_check": true
    },
    {
@@ -4553,8 +4567,8 @@
     "value_score": null,
     "p_s": 2.724566,
     "start_price": 0.005432,
-    "end_price": 0.004332,
-    "return": -0.202612,
+    "end_price": 0.004207,
+    "return": -0.225593,
     "price_check": true
    },
    {
@@ -4567,8 +4581,8 @@
     "value_score": null,
     "p_s": 2.990672,
     "start_price": 0.051444,
-    "end_price": 0.050798,
-    "return": -0.012567,
+    "end_price": 0.050297,
+    "return": -0.022294,
     "price_check": true
    },
    {
@@ -4581,8 +4595,8 @@
     "value_score": null,
     "p_s": 3.129731,
     "start_price": 0.007199,
-    "end_price": 0.005385,
-    "return": -0.251996,
+    "end_price": 0.005463,
+    "return": -0.241159,
     "price_check": true
    },
    {
@@ -4595,8 +4609,8 @@
     "value_score": null,
     "p_s": 3.546896,
     "start_price": 0.182692,
-    "end_price": 0.156246,
-    "return": -0.144754,
+    "end_price": 0.150498,
+    "return": -0.17622,
     "price_check": true
    },
    {
@@ -4609,8 +4623,8 @@
     "value_score": null,
     "p_s": 3.84138,
     "start_price": 52.032222,
-    "end_price": 38.8918,
-    "return": -0.252544,
+    "end_price": 37.896413,
+    "return": -0.271674,
     "price_check": true
    },
    {
@@ -4623,8 +4637,8 @@
     "value_score": null,
     "p_s": 3.898553,
     "start_price": 0.423392,
-    "end_price": 0.29786,
-    "return": -0.296491,
+    "end_price": 0.291627,
+    "return": -0.311214,
     "price_check": true
    },
    {
@@ -4637,8 +4651,8 @@
     "value_score": null,
     "p_s": 3.904609,
     "start_price": 0.042801,
-    "end_price": 0.034481,
-    "return": -0.1944,
+    "end_price": 0.036155,
+    "return": -0.155284,
     "price_check": true
    },
    {
@@ -4651,8 +4665,8 @@
     "value_score": null,
     "p_s": 4.460217,
     "start_price": 0.000119,
-    "end_price": 8.6e-05,
-    "return": -0.281437,
+    "end_price": null,
+    "return": null,
     "price_check": true
    },
    {
@@ -4665,8 +4679,8 @@
     "value_score": null,
     "p_s": 4.79925,
     "start_price": 0.029862,
-    "end_price": 0.018733,
-    "return": -0.372665,
+    "end_price": 0.019285,
+    "return": -0.354185,
     "price_check": true
    },
    {
@@ -4679,8 +4693,8 @@
     "value_score": null,
     "p_s": 5.004075,
     "start_price": 0.075544,
-    "end_price": 0.06747,
-    "return": -0.106887,
+    "end_price": 0.06965,
+    "return": -0.078026,
     "price_check": true
    },
    {
@@ -4693,8 +4707,8 @@
     "value_score": null,
     "p_s": 5.461113,
     "start_price": 0.038716,
-    "end_price": 0.030258,
-    "return": -0.21844,
+    "end_price": 0.030202,
+    "return": -0.21991,
     "price_check": true
    },
    {
@@ -4707,8 +4721,8 @@
     "value_score": null,
     "p_s": 6.037925,
     "start_price": 0.007173,
-    "end_price": 0.004154,
-    "return": -0.420862,
+    "end_price": 0.003979,
+    "return": -0.44522,
     "price_check": true
    },
    {
@@ -4721,8 +4735,8 @@
     "value_score": null,
     "p_s": 8.039842,
     "start_price": 0.038502,
-    "end_price": 0.034055,
-    "return": -0.115499,
+    "end_price": 0.034422,
+    "return": -0.105967,
     "price_check": true
    },
    {
@@ -4735,8 +4749,8 @@
     "value_score": null,
     "p_s": 10.355493,
     "start_price": 0.002358,
-    "end_price": 0.00229,
-    "return": -0.028799,
+    "end_price": 0.002302,
+    "return": -0.024035,
     "price_check": true
    },
    {
@@ -4749,8 +4763,8 @@
     "value_score": null,
     "p_s": 11.045038,
     "start_price": 0.001412,
-    "end_price": 0.002726,
-    "return": 0.930425,
+    "end_price": 0.001533,
+    "return": 0.085418,
     "price_check": true
    },
    {
@@ -4763,8 +4777,8 @@
     "value_score": null,
     "p_s": 11.365235,
     "start_price": 0.030473,
-    "end_price": 0.024309,
-    "return": -0.202287,
+    "end_price": 0.024959,
+    "return": -0.180955,
     "price_check": true
    },
    {
@@ -4777,8 +4791,8 @@
     "value_score": null,
     "p_s": 11.963636,
     "start_price": 0.115903,
-    "end_price": 0.111211,
-    "return": -0.040478,
+    "end_price": 0.110505,
+    "return": -0.046571,
     "price_check": true
    },
    {
@@ -4791,8 +4805,8 @@
     "value_score": null,
     "p_s": 14.7141,
     "start_price": 0.003463,
-    "end_price": 0.003078,
-    "return": -0.11103,
+    "end_price": 0.003123,
+    "return": -0.098231,
     "price_check": true
    },
    {
@@ -4805,8 +4819,8 @@
     "value_score": null,
     "p_s": 18.874987,
     "start_price": 0.00964,
-    "end_price": 0.007274,
-    "return": -0.245516,
+    "end_price": 0.007286,
+    "return": -0.244237,
     "price_check": true
    },
    {
@@ -4819,8 +4833,8 @@
     "value_score": null,
     "p_s": 28.04868,
     "start_price": 0.017961,
-    "end_price": 0.014875,
-    "return": -0.171837,
+    "end_price": 0.014444,
+    "return": -0.195856,
     "price_check": true
    },
    {
@@ -4833,8 +4847,8 @@
     "value_score": null,
     "p_s": null,
     "start_price": 0.198318,
-    "end_price": 0.199077,
-    "return": 0.003829,
+    "end_price": null,
+    "return": null,
     "price_check": true
    },
    {
@@ -4847,8 +4861,8 @@
     "value_score": null,
     "p_s": null,
     "start_price": 0.23539,
-    "end_price": 0.1916,
-    "return": -0.186033,
+    "end_price": 0.184357,
+    "return": -0.216803,
     "price_check": true
    },
    {
@@ -4861,8 +4875,8 @@
     "value_score": null,
     "p_s": null,
     "start_price": 0.000104,
-    "end_price": 1.8e-05,
-    "return": -0.826823,
+    "end_price": 1e-06,
+    "return": -0.99038,
     "price_check": true
    },
    {
